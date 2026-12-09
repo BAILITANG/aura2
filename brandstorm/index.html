@@ -1,0 +1,2194 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'Oréal Brandstorm 2027 — Mission Document (中英对照版)</title>
+  <meta name="claude:search" content="A bilingual Chinese-English reading page of the L'Oréal Brandstorm 2027 mission document, pages 4 to 26. Readers switch between Chinese, English and side-by-side modes and jump between pages from a table of contents. It covers the playing fields, submission rules, evaluation criteria, the Dermatological Beauty division, market trends, beauty tech and sustainability." />
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Fonts: Inter & Noto Sans SC -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400;1,600&family=Noto+Sans+SC:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --loreal-teal: #005f73;
+      --loreal-teal-light: #0a6c74;
+      --loreal-green: #1f7a3d;
+      --bg-canvas: #f3f5f7;
+    }
+
+    body {
+      font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+      background-color: var(--bg-canvas);
+      color: #1e293b;
+      line-height: 1.65;
+    }
+
+    /* Language Mode Toggling */
+    body.mode-zh .lang-en {
+      display: none !important;
+    }
+    body.mode-en .lang-zh {
+      display: none !important;
+    }
+
+    /* Bilingual styling: subtle teal left border for paired Chinese blocks */
+    body.mode-bilingual .zh-block {
+      border-left: 2.5px solid #0a6c74;
+      padding-left: 0.7rem;
+      margin-top: 0.3rem;
+      color: #334155;
+      background-color: rgba(10, 108, 116, 0.035);
+      padding-top: 0.2rem;
+      padding-bottom: 0.2rem;
+      border-radius: 0 0.25rem 0.25rem 0;
+    }
+    body.mode-zh .zh-block {
+      color: #1e293b;
+    }
+
+    /* A4 Page Card Styling */
+    .page-card {
+      max-width: 860px;
+      margin: 0 auto 2rem auto;
+      background: #ffffff;
+      border-radius: 14px;
+      box-shadow: 0 4px 24px rgba(15, 23, 42, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+      padding: 2.75rem 3rem 2rem 3rem;
+      position: relative;
+      border: 1px solid rgba(226, 232, 240, 0.85);
+    }
+
+    @media (max-width: 640px) {
+      .page-card {
+        padding: 2.5rem 1.25rem 1.75rem 1.25rem;
+        border-radius: 10px;
+        margin-bottom: 1.25rem;
+      }
+    }
+
+    .page-badge {
+      position: absolute;
+      top: 1rem;
+      left: 1.25rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+      color: #475569;
+      background: #f1f5f9;
+      border: 1px solid #e2e8f0;
+      padding: 0.2rem 0.65rem;
+      border-radius: 9999px;
+      letter-spacing: 0.02em;
+    }
+
+    .page-footer {
+      margin-top: 2.25rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid #f1f5f9;
+      text-align: center;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--loreal-green);
+      letter-spacing: 0.03em;
+    }
+
+    .section-title {
+      color: var(--loreal-teal);
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+    }
+
+    .doc-table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.875rem;
+    }
+    .doc-table th,
+    .doc-table td {
+      border: 1px solid #94a3b8;
+      padding: 0.65rem 0.8rem;
+      vertical-align: top;
+      text-align: left;
+    }
+    .doc-table th {
+      background-color: #f8fafc;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .footnote-area {
+      margin-top: 1.5rem;
+      padding-top: 0.75rem;
+      border-top: 1px solid #cbd5e1;
+      font-size: 0.72rem;
+      color: #64748b;
+      line-height: 1.5;
+    }
+
+    /* Custom Scrollbar for Sidebar */
+    .toc-scroll::-webkit-scrollbar {
+      width: 5px;
+    }
+    .toc-scroll::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+
+    .toc-link.active {
+      background-color: rgba(0, 95, 115, 0.1);
+      color: #005f73;
+      font-weight: 600;
+    }
+
+    @media print {
+      .no-print {
+        display: none !important;
+      }
+      body {
+        background: #fff;
+      }
+      .page-card {
+        box-shadow: none;
+        border: none;
+        page-break-after: always;
+        margin: 0 auto;
+        padding: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body class="mode-bilingual antialiased">
+
+  <!-- Top-Right Fixed Language Switcher -->
+  <div class="no-print fixed top-3 right-3 sm:top-4 sm:right-5 z-50 flex items-center gap-2">
+    <!-- Mobile TOC Toggle Button -->
+    <button
+      id="toc-toggle-btn"
+      onclick="toggleTocDrawer()"
+      class="xl:hidden flex items-center gap-1.5 bg-white/95 backdrop-blur-md text-slate-700 hover:text-teal-800 border border-slate-200 shadow-lg rounded-full px-3.5 py-2 text-xs font-semibold transition"
+      aria-label="目录导航"
+    >
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h12" />
+      </svg>
+      <span>目录</span>
+    </button>
+
+    <!-- Language Segmented Control -->
+    <div class="bg-white/95 backdrop-blur-md p-1 rounded-full shadow-lg border border-slate-200 flex items-center text-xs sm:text-sm font-semibold">
+      <button
+        id="btn-lang-zh"
+        onclick="setLang('zh')"
+        class="lang-btn px-3 sm:px-3.5 py-1.5 rounded-full transition-all text-slate-600 hover:text-slate-900"
+      >
+        中文
+      </button>
+      <button
+        id="btn-lang-en"
+        onclick="setLang('en')"
+        class="lang-btn px-3 sm:px-3.5 py-1.5 rounded-full transition-all text-slate-600 hover:text-slate-900"
+      >
+        English
+      </button>
+      <button
+        id="btn-lang-bilingual"
+        onclick="setLang('bilingual')"
+        class="lang-btn px-3 sm:px-3.5 py-1.5 rounded-full transition-all bg-[#005f73] text-white shadow-sm"
+      >
+        中英对照
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Drawer Overlay -->
+  <div id="toc-overlay" onclick="toggleTocDrawer()" class="no-print fixed inset-0 bg-slate-900/40 backdrop-blur-xs z-40 hidden xl:hidden"></div>
+
+  <!-- Left Sidebar Table of Contents -->
+  <aside
+    id="toc-sidebar"
+    class="no-print fixed top-0 left-0 h-full w-64 bg-white border-r border-slate-200 z-40 transform -translate-x-full xl:translate-x-0 transition-transform duration-200 flex flex-col shadow-xl xl:shadow-none"
+  >
+    <div class="p-4 border-b border-slate-100 flex items-center justify-between">
+      <div>
+        <div class="text-[11px] font-bold tracking-wider uppercase text-[#005f73]">L'Oréal Brandstorm 2027</div>
+        <div class="text-sm font-bold text-slate-800">Mission Document</div>
+        <div class="text-[11px] text-slate-400">Pages 4/26 – 26/26</div>
+      </div>
+      <button onclick="toggleTocDrawer()" class="xl:hidden p-1.5 rounded-lg text-slate-400 hover:bg-slate-100">
+        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+        </svg>
+      </button>
+    </div>
+
+    <nav class="toc-scroll flex-1 overflow-y-auto p-3 space-y-1 text-xs">
+      <div class="px-2.5 pt-1 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400">赛题与提交规则</div>
+      <a href="#page-4" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">4/26 · 赛道 2 & 3 / Responsible AI</a>
+      <a href="#page-5" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">5/26 · 提交成果与 3 页 PPT 框架</a>
+      <a href="#page-6" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">6/26 · 3 分钟视频 & 项目评审标准</a>
+      <a href="#page-7" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">7/26 · 团队评审标准 & AI 预筛</a>
+      <a href="#page-8" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">8/26 · OpenAI o3 说明 & 黄金法则</a>
+
+      <div class="px-2.5 pt-3 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400">皮肤科学美容部 (LDB)</div>
+      <a href="#page-9" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">9/26 · 部门简介 (Introduction)</a>
+      <a href="#page-10" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">10/26 · 2025 业绩数据 & 5 大品牌</a>
+      <a href="#page-11" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">11/26 · 理肤泉 & 适乐肤</a>
+      <a href="#page-12" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">12/26 · 薇姿 & 修丽可</a>
+      <a href="#page-13" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">13/26 · SkinBetter & 辛纳影子营销</a>
+      <a href="#page-14" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">14/26 · 杜兰特 / PSG / 法拉利合作</a>
+      <a href="#page-15" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">15/26 · 好莱坞合作 & 医学领导力</a>
+      <a href="#page-16" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">16/26 · 数字化领导力 & 市场规模</a>
+
+      <div class="px-2.5 pt-3 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400">市场与趋势</div>
+      <a href="#page-17" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">17/26 · 目标人群 & 关键趋势</a>
+      <a href="#page-18" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">18/26 · 2025 趋势图 & 医美时代</a>
+      <a href="#page-19" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">19/26 · 头皮健康 & 防晒光防护</a>
+      <a href="#page-20" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">20/26 · 防晒公益 & 美妆科技之旅</a>
+      <a href="#page-21" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">21/26 · Spotscan+ & ScalpConsult</a>
+      <a href="#page-22" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">22/26 · 修丽可 1:1 问诊 & DE&I</a>
+
+      <div class="px-2.5 pt-3 pb-1 text-[10px] font-bold uppercase tracking-wider text-slate-400">集团承诺与可持续发展</div>
+      <a href="#page-23" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">23/26 · DE&I 四大支柱与奖项</a>
+      <a href="#page-24" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">24/26 · 皮肤健康公益行动</a>
+      <a href="#page-25" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">25/26 · 集团可持续发展 & 2025 成果</a>
+      <a href="#page-26" onclick="closeTocOnMobile()" class="toc-link block px-2.5 py-1.5 rounded-lg text-slate-600 hover:bg-slate-100 transition">26/26 · 可持续奖项 & 替换装革命</a>
+    </nav>
+  </aside>
+
+  <!-- Main Document Stream -->
+  <main class="xl:pl-64 pt-16 sm:pt-20 pb-16 px-3 sm:px-6">
+    <!-- Top Document Title Header -->
+    <div class="max-w-[860px] mx-auto mb-6 flex flex-col sm:flex-row sm:items-end justify-between gap-2 px-1">
+      <div>
+        <div class="text-xs font-bold tracking-widest uppercase text-[#005f73]">L'ORÉAL BRANDSTORM 2027</div>
+        <h1 class="text-xl sm:text-2xl font-extrabold text-slate-900">
+          <span class="lang-en">MISSION DOCUMENT</span>
+          <span class="lang-zh">官方任务书（完整双语版）</span>
+        </h1>
+      </div>
+      <div class="text-xs text-slate-500">Pages 4/26 – 26/26 · 可在右上角切换语言模式</div>
+    </div>
+
+    <!-- ==================== PAGE 4/26 ==================== -->
+    <article class="page-card" id="page-4">
+      <span class="page-badge">4/26</span>
+
+      <!-- Playing field 2 -->
+      <div class="mt-2 mb-6">
+        <h2 class="text-base font-bold text-slate-900 mb-3">
+          <span class="lang-en block">Playing field 2: Design personalized support &amp; education</span>
+          <span class="lang-zh zh-block block">赛道 2：设计个性化支持与教育</span>
+        </h2>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
+          <!-- Left Visual Card: Smart Scalp/Skin Diagnostic Device -->
+          <div class="md:col-span-5">
+            <div class="rounded-xl overflow-hidden border border-slate-200 bg-gradient-to-br from-slate-100 to-slate-200 p-4 flex flex-col items-center justify-center min-h-[210px] relative">
+              <svg class="w-28 h-28 text-slate-700" viewBox="0 0 120 120" fill="none">
+                <circle cx="60" cy="82" r="28" fill="#1e293b" opacity="0.9"/>
+                <circle cx="60" cy="82" r="20" stroke="#38bdf8" stroke-width="2" stroke-dasharray="4 3"/>
+                <rect x="48" y="16" width="24" height="52" rx="12" fill="#ffffff" stroke="#64748b" stroke-width="2.5"/>
+                <circle cx="60" cy="30" r="3" fill="#94a3b8"/>
+                <circle cx="60" cy="40" r="3" fill="#94a3b8"/>
+                <circle cx="60" cy="50" r="3" fill="#0ea5e9"/>
+                <circle cx="60" cy="76" r="10" fill="#e0f2fe" stroke="#0284c7" stroke-width="2"/>
+              </svg>
+              <div class="mt-2 text-[11px] font-semibold text-slate-600 text-center">
+                <span class="lang-en">AI Scalp &amp; Skin Diagnostic Device</span>
+                <span class="lang-zh block text-[10px] text-slate-500">智能头皮与皮肤检测仪示意图</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Text -->
+          <div class="md:col-span-7 space-y-3 text-sm text-slate-700">
+            <div>
+              <p class="lang-en">Give healthcare professionals and consumers access to reliable dermatological knowledge through social media, AI and other advanced technologies. In a world filled with misinformation, how can we re-establish science as the universal source of truth, leveraging medical authority with congresses, beauty tech, new digital technologies and brand activations?</p>
+              <p class="lang-zh zh-block">通过社交媒体、人工智能及其他先进技术，为医疗专业人士和消费者提供可靠的皮肤学知识。在这个充斥着虚假信息的世界里，我们如何通过学术会议、美妆科技、新型数字技术和品牌活动，充分发挥医学权威性，重新确立科学作为普适的真相来源？</p>
+            </div>
+            <div>
+              <p class="lang-en">Explore how these tools can make information more personalized, accessible and easier to understand, while grounding it in trusted medical expertise.</p>
+              <p class="lang-zh zh-block">探索这些工具如何在扎根于可信赖的医学专业知识的同时，让信息更加个性化、易于获取且更易理解。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Playing field 3 -->
+      <div class="mt-7 mb-6">
+        <h2 class="text-base font-bold text-slate-900 mb-3">
+          <span class="lang-en block">Playing field 3: Reinvent the doctor-patient relationship</span>
+          <span class="lang-zh zh-block block">赛道 3：重塑医患关系</span>
+        </h2>
+
+        <div class="space-y-3 text-sm text-slate-700">
+          <div>
+            <p class="lang-en">Rethink the relationship between patients and doctors as AI, beauty apps and other technologies and services give patients increased access to information and tools.</p>
+            <p class="lang-zh zh-block">随着人工智能、美妆应用程序以及其他技术和服务让患者能够获取更多信息和工具，重新思考患者与医生之间的关系。</p>
+          </div>
+          <div>
+            <p class="lang-en">Explore how AI can improve the entire patient journey: booking an appointment, preparing for the consultation, supporting diagnosis and explanations, and providing follow-up care, including relevant touchpoints in pharmacies and points of sale. Consider teleconsultations in all their forms, pharmacy consultation cabins and the role of pharmacists. Focus on patient support, treatment adherence and education. Keep the medical edge at the core and explore the patient pathway from prescription to product discovery and act of purchase.</p>
+            <p class="lang-zh zh-block">探索人工智能如何改善整个患者旅程：预约挂号、问诊准备、辅助诊断与解释说明，以及提供后续护理，包括药房和销售点的相关触点。考虑各种形式的远程问诊、药房咨询室以及药剂师的作用。聚焦患者支持、治疗依从性和健康教育。以医学专业优势为核心，探索从处方到产品发现及购买行为的患者路径。</p>
+          </div>
+        </div>
+
+        <!-- Centered Visual Card: Doctor-Patient Clinical Consultation -->
+        <div class="my-6 max-w-md mx-auto">
+          <div class="rounded-xl overflow-hidden border border-stone-200 bg-gradient-to-r from-stone-800 via-stone-700 to-amber-950/90 text-white p-6 flex items-center justify-between gap-4 shadow-sm">
+            <div class="space-y-1">
+              <div class="text-[10px] uppercase tracking-widest text-amber-200/90 font-semibold">Clinical Consultation</div>
+              <div class="text-sm font-bold">
+                <span class="lang-en">Doctor–Patient Care Pathway</span>
+                <span class="lang-zh block text-xs font-normal text-stone-200">皮肤科医生临床问诊与皮肤评估</span>
+              </div>
+              <div class="text-[11px] text-stone-300">Appointment → Diagnosis → Follow-up</div>
+            </div>
+            <svg class="w-16 h-16 shrink-0 text-amber-200/80" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 19.128a9.38 9.38 0 002.625.372 9.337 9.337 0 004.121-.952 4.125 4.125 0 00-7.533-2.493M15 19.128v-.003c0-1.113-.285-2.16-.786-3.07M15 19.128v.106A12.318 12.318 0 018.624 21c-2.331 0-4.512-.645-6.374-1.766l-.001-.109a6.375 6.375 0 0111.964-3.07M12 6.375a3.375 3.375 0 11-6.75 0 3.375 3.375 0 016.75 0zm8.25 2.25a2.625 2.625 0 11-5.25 0 2.625 2.625 0 015.25 0z" />
+            </svg>
+          </div>
+        </div>
+
+        <!-- Responsible AI Disclaimer -->
+        <div class="max-w-xl mx-auto text-center text-xs sm:text-sm italic text-slate-600 bg-slate-50 border border-slate-200/80 rounded-xl p-4">
+          <p class="lang-en"><strong>Responsible AI disclaimer:</strong> All proposed solutions should be designed to minimize bias and support inclusivity across skin tones (Fitzpatrick phototypes I–VI), ages and genders, while respecting the highest standards of medical ethics, data privacy and human oversight.</p>
+          <p class="lang-zh mt-2 not-italic text-slate-700"><strong>负责任的人工智能免责声明：</strong> 所有提交的解决方案都应旨在最大限度地减少偏见，并支持跨肤色（Fitzpatrick 皮肤分型 I–VI 型）、跨年龄和跨性别的包容性，同时遵守最高标准的医学伦理、数据隐私和人工监督。</p>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 5/26 ==================== -->
+    <article class="page-card" id="page-5">
+      <span class="page-badge">5/26</span>
+
+      <div class="mt-2 space-y-4 text-sm text-slate-700">
+        <div>
+          <p class="lang-en">For the initial submission you will be asked to upload <strong>3 slides explaining your idea</strong> (ppt, pptx or pdf format) and a <strong>3-min pitch video</strong> (mp4 format) <strong>presenting your team by answering questions based on Brandstorm Team criteria.</strong></p>
+          <p class="lang-zh zh-block">初赛提交时，您需要上传 <strong>3 页幻灯片</strong>来阐述您的创意（ppt、pptx 或 pdf 格式）以及一段 <strong>3 分钟的演讲视频</strong>（mp4 格式），<strong>根据 Brandstorm 团队标准回答问题以展示您的团队。</strong></p>
+        </div>
+
+        <h2 class="section-title text-xl pt-2">
+          <span class="lang-en block">DELIVERABLES &amp; FRAMEWORK</span>
+          <span class="lang-zh block text-lg mt-0.5">提交成果与框架</span>
+        </h2>
+
+        <div>
+          <p class="lang-en">For the first stage of competition, you are asked to produce:</p>
+          <p class="lang-zh zh-block">在比赛的第一阶段，您需要制作以下内容：</p>
+        </div>
+
+        <div class="pl-2 sm:pl-4">
+          <h3 class="text-base font-semibold text-slate-700">
+            <span class="lang-en block">I. &nbsp;3-slide pitch to explain your project (ppt, pptx or pdf format, 50MB max)</span>
+            <span class="lang-zh zh-block block">I. &nbsp;用于阐述项目的 3 页提案幻灯片（ppt、pptx 或 pdf 格式，最大 50MB）</span>
+          </h3>
+        </div>
+
+        <div>
+          <p class="lang-en">Use <strong>3 slides only</strong> to pitch your idea. No introduction/welcome or final thank you slide is necessary. Give information about the solution, e.g., how it is feasible and scalable, how does it align with sustainability and inclusivity.</p>
+          <p class="lang-zh zh-block"><strong>仅使用 3 页幻灯片</strong>来展示您的创意。无需封面/欢迎页或结尾致谢页。请提供有关解决方案的信息，例如：方案的可行性与可扩展性如何，以及如何契合可持续发展与包容性理念。</p>
+        </div>
+
+        <div>
+          <p class="lang-en">Use the frame below to help you develop and pitch your project:</p>
+          <p class="lang-zh zh-block">请使用以下框架帮助您构思和展示项目：</p>
+        </div>
+
+        <!-- Framework Table -->
+        <div class="overflow-x-auto pt-1">
+          <table class="doc-table">
+            <thead>
+              <tr>
+                <th class="w-1/3">
+                  <span class="lang-en block">OBJECTIVE</span>
+                  <span class="lang-zh block text-xs text-teal-800">目标</span>
+                </th>
+                <th class="w-2/3">
+                  <span class="lang-en block">EXPLANATION</span>
+                  <span class="lang-zh block text-xs text-teal-800">说明</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="lang-en"><strong>Focus your project on a L'Oréal business scope</strong> (remember that it must be scalable)</div>
+                  <div class="lang-zh zh-block"><strong>将项目聚焦于欧莱雅的业务范围</strong>（请记住方案必须具备可扩展性）</div>
+                </td>
+                <td>
+                  <div class="lang-en">
+                    Please choose what of the below scopes your project will cover:
+                    <ul class="list-disc pl-5 mt-1 space-y-0.5">
+                      <li>L'Oréal Groupe (project scalable to all the Group)</li>
+                      <li>L'Oréal Dermatological Beauty division (project focus only to the division of the Group)</li>
+                      <li>L'Oréal Dermatological Beauty division brand (specific focus on a brand)</li>
+                    </ul>
+                  </div>
+                  <div class="lang-zh zh-block">
+                    请选择您的项目将涵盖以下哪一范围：
+                    <ul class="list-disc pl-5 mt-1 space-y-0.5">
+                      <li>欧莱雅集团（可扩展至整个集团的项目）</li>
+                      <li>欧莱雅皮肤科学美容部（仅聚焦于集团下的该部门）</li>
+                      <li>欧莱雅皮肤科学美容部旗下品牌（具体聚焦于某一品牌）</li>
+                    </ul>
+                  </div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="lang-en"><strong>Elevator pitch:</strong> Describe your innovation in one simple paragraph</div>
+                  <div class="lang-zh zh-block"><strong>电梯演讲：</strong>用简短的一段话描述您的创新</div>
+                </td>
+                <td>
+                  <div class="lang-en">In a few sentences present your concept and explain what makes your solution innovative.</div>
+                  <div class="lang-zh zh-block">用几句话介绍您的概念，并解释是什么让您的解决方案具有创新性。</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="lang-en">Does your solution align with <strong>sustainability</strong> and <strong>inclusivity</strong> commitments of L'Oréal?</div>
+                  <div class="lang-zh zh-block">您的解决方案是否符合欧莱雅的<strong>可持续发展</strong>和<strong>包容性</strong>承诺？</div>
+                </td>
+                <td>
+                  <div class="lang-en">Show how your solution is sustainable and inclusive e.g., choice of materials, target group.</div>
+                  <div class="lang-zh zh-block">展示您的解决方案如何体现可持续性和包容性，例如材料的选择、目标群体等。</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="lang-en">Is your solution <strong>scalable</strong> at a worldwide level?</div>
+                  <div class="lang-zh zh-block">您的解决方案是否具备全球范围内的<strong>可扩展性</strong>？</div>
+                </td>
+                <td>
+                  <div class="lang-en">Explain if it would be possible to introduce your solution globally and why?</div>
+                  <div class="lang-zh zh-block">解释是否有可能将您的解决方案推向全球，以及原因是什么？</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="lang-en">Would it be <strong>feasible</strong> in terms of cost and profitability? What would be the approximate selling price?</div>
+                  <div class="lang-zh zh-block">从成本和盈利能力的角度来看，方案是否<strong>可行</strong>？大概的售价是多少？</div>
+                </td>
+                <td>
+                  <div class="lang-en">Be aware of how realistic your solution is, it can be based on estimations. You don't have to build a business plan; we are interested in hearing your idea more!</div>
+                  <div class="lang-zh zh-block">评估解决方案的现实可行性，可以基于估算。您不需要撰写完整的商业计划书，我们更想听到您的创意！</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="lang-en">Describe the <strong>Key Performance Indicators (KPIs)</strong> you will use to assess the success of your innovation.</div>
+                  <div class="lang-zh zh-block">描述您将用于评估创新成功与否的<strong>关键绩效指标 (KPIs)</strong>。</div>
+                </td>
+                <td>
+                  <div class="lang-en">How will you measure the success of the implementation of your solution, e.g., number of users, sold units, engagement.</div>
+                  <div class="lang-zh zh-block">您将如何衡量解决方案落地的成功程度，例如用户数量、产品销量、互动率等。</div>
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 6/26 ==================== -->
+    <article class="page-card" id="page-6">
+      <span class="page-badge">6/26</span>
+
+      <div class="mt-2 space-y-4 text-sm text-slate-700">
+        <div class="pl-2 sm:pl-4">
+          <h3 class="text-base font-semibold text-slate-700">
+            <span class="lang-en block">II. &nbsp;3 minutes pitch video to present your team by answering 5 questions based on Brandstorm Team criteria (mp4 format, 50MB max)</span>
+            <span class="lang-zh zh-block block">II. &nbsp;3 分钟的演讲视频，根据 Brandstorm 团队标准回答 5 个问题以展示您的团队（mp4 格式，最大 50MB）</span>
+          </h3>
+        </div>
+
+        <div>
+          <p class="lang-en">In the <strong>video</strong>, focus on presenting your team, not your innovation idea. Tell us more about who you are by answering 5 questions, based on Brandstorm Team criteria (that you can find below). The team can assign questions amongst themselves, ensuring everyone gets a chance to speak in the video.</p>
+          <p class="lang-zh zh-block">在<strong>视频</strong>中，请重点展示您的团队，而非您的创新创意。通过回答基于 Brandstorm 团队标准（见下文）的 5 个问题，向我们介绍你们是谁。团队成员可以自行分配问题，确保每个人都有机会在视频中发言。</p>
+        </div>
+
+        <div>
+          <p class="lang-en font-medium">Please answer the following questions:</p>
+          <p class="lang-zh zh-block font-medium">请回答以下问题：</p>
+          <ol class="list-decimal pl-6 mt-2 space-y-2">
+            <li>
+              <span class="lang-en block"><strong>Judgment:</strong> What guided your decision-making in complex situations?</span>
+              <span class="lang-zh zh-block block"><strong>判断力 (Judgment)：</strong>在复杂情况下，是什么指导了你们的决策？</span>
+            </li>
+            <li>
+              <span class="lang-en block"><strong>Resilience:</strong> What were the hurdles during the project and how did the team overcome them?</span>
+              <span class="lang-zh zh-block block"><strong>韧性 (Resilience)：</strong>项目过程中遇到了哪些障碍？团队是如何克服的？</span>
+            </li>
+            <li>
+              <span class="lang-en block"><strong>Ambition:</strong> What were the vision and long-term goals of your project?</span>
+              <span class="lang-zh zh-block block"><strong>进取心 (Ambition)：</strong>你们项目的愿景和长期目标是什么？</span>
+            </li>
+            <li>
+              <span class="lang-en block"><strong>Empathy:</strong> How do you support each other as a team?</span>
+              <span class="lang-zh zh-block block"><strong>同理心 (Empathy)：</strong>作为一个团队，你们是如何相互支持的？</span>
+            </li>
+            <li>
+              <span class="lang-en block"><strong>Learning Agility:</strong> Did you encounter unfamiliar topics and how did you deal with it?</span>
+              <span class="lang-zh zh-block block"><strong>学习敏锐度 (Learning Agility)：</strong>你们是否遇到过不熟悉的领域？你们是如何应对的？</span>
+            </li>
+          </ol>
+        </div>
+
+        <h2 class="section-title text-xl pt-3">
+          <span class="lang-en block">EVALUATION CRITERIA</span>
+          <span class="lang-zh block text-lg mt-0.5">评审标准</span>
+        </h2>
+
+        <div>
+          <h3 class="font-bold text-slate-900">
+            <span class="lang-en block">Project evaluation criteria at every step of the competition</span>
+            <span class="lang-zh zh-block block">比赛各阶段的项目评审标准</span>
+          </h3>
+          <p class="lang-en mt-1">At each step, the projects will be evaluated out of 25 points. The criteria are detailed below.</p>
+          <p class="lang-zh zh-block">在每个阶段，项目的满分均为 25 分。具体标准详见下表。</p>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="doc-table">
+            <thead>
+              <tr>
+                <th class="w-1/2">
+                  <span class="lang-en">EVALUATION CRITERIA</span>
+                  <span class="lang-zh text-teal-800 ml-1">评审标准</span>
+                </th>
+                <th class="w-1/2">
+                  <span class="lang-en">MAX POINTS</span>
+                  <span class="lang-zh text-teal-800 ml-1">最高分</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><span class="lang-en">INNOVATIVE</span> <span class="lang-zh text-slate-600">创新性</span></td>
+                <td>5</td>
+              </tr>
+              <tr>
+                <td><span class="lang-en">SUSTAINABLE</span> <span class="lang-zh text-slate-600">可持续性</span></td>
+                <td>5</td>
+              </tr>
+              <tr>
+                <td><span class="lang-en">INCLUSIVE</span> <span class="lang-zh text-slate-600">包容性</span></td>
+                <td>5</td>
+              </tr>
+              <tr>
+                <td><span class="lang-en">FEASIBLE</span> <span class="lang-zh text-slate-600">可行性</span></td>
+                <td>5</td>
+              </tr>
+              <tr>
+                <td><span class="lang-en">SCALABLE</span> <span class="lang-zh text-slate-600">可扩展性</span></td>
+                <td>5</td>
+              </tr>
+              <tr class="font-bold bg-slate-50">
+                <td><span class="lang-en">TOTAL GRADE</span> <span class="lang-zh text-slate-800">总分</span></td>
+                <td>25</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pt-1 space-y-2">
+          <h4 class="font-bold text-slate-900">
+            <span class="lang-en block">What are we expecting from you?</span>
+            <span class="lang-zh zh-block block">我们对你们有何期待？</span>
+          </h4>
+          <div>
+            <p class="lang-en"><strong>Innovative</strong> - We want your team to be bold and bring to the table the products and solutions never seen before.</p>
+            <p class="lang-zh zh-block"><strong>创新性 (Innovative)</strong> —— 我们希望你们的团队大胆创新，提出前所未有的产品和解决方案。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 7/26 ==================== -->
+    <article class="page-card" id="page-7">
+      <span class="page-badge">7/26</span>
+
+      <div class="mt-2 space-y-4 text-sm text-slate-700">
+        <div class="space-y-3">
+          <div>
+            <p class="lang-en"><strong>Sustainable</strong> – We want your team to take the responsibility and be mindful of the impact that your project will have on the planet.</p>
+            <p class="lang-zh zh-block"><strong>可持续性 (Sustainable)</strong> —— 我们希望你们的团队承担起责任，关注项目对地球产生的影响。</p>
+          </div>
+          <div>
+            <p class="lang-en"><strong>Inclusive</strong> – We want your team to be mindful of diverse needs in our society to not exclude any particular social groups (gender, sexual orientation, socio-economic and multicultural origins, people with disability, all ages &amp; generations...), and to make your project as equally accessible as possible to all potential users.</p>
+            <p class="lang-zh zh-block"><strong>包容性 (Inclusive)</strong> —— 我们希望你们的团队关注社会中的多元化需求，不排斥任何特定社会群体（性别、性取向、社会经济和多元文化背景、残障人士、各年龄段及代际人群等），并使项目尽可能平等地惠及所有潜在用户。</p>
+          </div>
+          <div>
+            <p class="lang-en"><strong>Feasible</strong> – We want your project to be realistic and possible to implement.</p>
+            <p class="lang-zh zh-block"><strong>可行性 (Feasible)</strong> —— 我们希望你们的项目切合实际且具备落地实施的可能。</p>
+          </div>
+          <div>
+            <p class="lang-en"><strong>Scalable</strong> – We want your team to present a project realizable on a big scale.</p>
+            <p class="lang-zh zh-block"><strong>可扩展性 (Scalable)</strong> —— 我们希望你们的团队呈现一个能够大规模推广的项目。</p>
+          </div>
+        </div>
+
+        <div class="pt-2">
+          <h3 class="font-bold text-slate-900">
+            <span class="lang-en block">Team evaluation criteria at every step of the competition</span>
+            <span class="lang-zh zh-block block">比赛各阶段的团队评审标准</span>
+          </h3>
+          <p class="lang-en mt-1">Aside from the project evaluation, L'Oréal experts will evaluate the teams' compatibility with Brandstorm Team criteria:</p>
+          <p class="lang-zh zh-block">除了项目评审外，欧莱雅专家还将评估团队与 Brandstorm 团队标准的契合度：</p>
+        </div>
+
+        <div class="overflow-x-auto">
+          <table class="doc-table">
+            <thead>
+              <tr>
+                <th class="w-1/2">
+                  <span class="lang-en">EVALUATION CRITERIA</span>
+                  <span class="lang-zh text-teal-800 ml-1">评审标准</span>
+                </th>
+                <th class="w-1/2">
+                  <span class="lang-en">MAX POINTS</span>
+                  <span class="lang-zh text-teal-800 ml-1">最高分</span>
+                </th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>
+                  <div class="lang-en"><strong>JUDGMENT</strong><br/><em class="text-slate-600">What guided your decision-making in complex situations?</em></div>
+                  <div class="lang-zh zh-block"><strong>判断力 (JUDGMENT)</strong><br/><em class="text-slate-600">在复杂情况下，是什么指导了你们的决策？</em></div>
+                </td>
+                <td>
+                  <div class="lang-en">Strongly observed (5 points)<br/>Observed (2 points)<br/>Not observed (0 point)</div>
+                  <div class="lang-zh zh-block">表现突出 (5 分)<br/>有所体现 (2 分)<br/>未体现 (0 分)</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="lang-en"><strong>RESILIENCE</strong><br/><em class="text-slate-600">What were the hurdles during the project and how did the team overcome them?</em></div>
+                  <div class="lang-zh zh-block"><strong>韧性 (RESILIENCE)</strong><br/><em class="text-slate-600">项目过程中遇到了哪些障碍？团队是如何克服的？</em></div>
+                </td>
+                <td>
+                  <div class="lang-en">Strongly observed (5 points)<br/>Observed (2 points)<br/>Not observed (0 point)</div>
+                  <div class="lang-zh zh-block">表现突出 (5 分)<br/>有所体现 (2 分)<br/>未体现 (0 分)</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="lang-en"><strong>AMBITION</strong><br/><em class="text-slate-600">What were the vision and long-term goals of your project?</em></div>
+                  <div class="lang-zh zh-block"><strong>进取心 (AMBITION)</strong><br/><em class="text-slate-600">你们项目的愿景和长期目标是什么？</em></div>
+                </td>
+                <td>
+                  <div class="lang-en">Strongly observed (5 points)<br/>Observed (2 points)<br/>Not observed (0 point)</div>
+                  <div class="lang-zh zh-block">表现突出 (5 分)<br/>有所体现 (2 分)<br/>未体现 (0 分)</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="lang-en"><strong>EMPATHY</strong><br/><em class="text-slate-600">How do you support each other as a team?</em></div>
+                  <div class="lang-zh zh-block"><strong>同理心 (EMPATHY)</strong><br/><em class="text-slate-600">作为一个团队，你们是如何相互支持的？</em></div>
+                </td>
+                <td>
+                  <div class="lang-en">Strongly observed (5 points)<br/>Observed (2 points)<br/>Not observed (0 point)</div>
+                  <div class="lang-zh zh-block">表现突出 (5 分)<br/>有所体现 (2 分)<br/>未体现 (0 分)</div>
+                </td>
+              </tr>
+              <tr>
+                <td>
+                  <div class="lang-en"><strong>LEARNING AGILITY</strong><br/><em class="text-slate-600">Did you encounter unfamiliar topics and how did you deal with it?</em></div>
+                  <div class="lang-zh zh-block"><strong>学习敏锐度 (LEARNING AGILITY)</strong><br/><em class="text-slate-600">你们是否遇到过不熟悉的领域？你们是如何应对的？</em></div>
+                </td>
+                <td>
+                  <div class="lang-en">Strongly observed (5 points)<br/>Observed (2 points)<br/>Not observed (0 point)</div>
+                  <div class="lang-zh zh-block">表现突出 (5 分)<br/>有所体现 (2 分)<br/>未体现 (0 分)</div>
+                </td>
+              </tr>
+              <tr class="font-bold bg-slate-50">
+                <td><span class="lang-en">TOTAL GRADE</span> <span class="lang-zh text-slate-800">总分</span></td>
+                <td>25</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="pt-1">
+          <p class="lang-en">Considering the high volume of applications, L'Oréal assessors will have access to an AI assistant to pre-screen applications during the local selection phase only. It is explicitly understood that any AI involvement is strictly for assistance; the <span class="text-slate-400 text-xs">(continues on next page)</span></p>
+          <p class="lang-zh zh-block">鉴于申请数量庞大，欧莱雅评审官仅在地区选拔阶段可以使用人工智能助手对申请进行预筛。需要明确的是，人工智能的介入严格仅作为辅助手段；（接下一页）</p>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 8/26 ==================== -->
+    <article class="page-card" id="page-8">
+      <span class="page-badge">8/26</span>
+
+      <div class="mt-2 space-y-4 text-sm text-slate-700">
+        <div>
+          <p class="lang-en">ultimate and final decision regarding your selection will always rest with a human jury.</p>
+          <p class="lang-zh zh-block">……关于您是否入选的最终决定权将始终掌握在人类评委团手中。</p>
+        </div>
+
+        <div>
+          <p class="lang-en"><strong>Which Tool?</strong> We have selected OpenAI's o3 model for its high performance in analyzing multi-layered submissions and extracting key insights. This engine has been specifically configured to assist our L'Oréal Brandstorm assessors in the evaluation of your projects.</p>
+          <p class="lang-zh zh-block"><strong>使用什么工具？</strong> 我们选择了 OpenAI 的 o3 模型，因为它在分析多层次提交材料和提取关键洞察方面表现出色。该引擎经过专门配置，旨在协助我们的欧莱雅 Brandstorm 评审官评估你们的项目。</p>
+        </div>
+
+        <div>
+          <p class="lang-en"><strong>How does it work?</strong> The assistant analyzes the structure and key criteria of your submission based exclusively on the Evaluation Criteria defined in our Official Rules and Mission Document. It provides our assessors with a pre-scoring against our 10 Evaluation Criteria, along with a clear justification for each score. Crucially, the assistant does not automatically discard any project; its role is to prepare the ground for our experts, ensuring that every single submission is seen and considered. There is no "automated average score" or final AI-driven grade/ranking. Instead, this synthesis allows our human assessors to open every project with a clear overview, focusing their expertise on valuing your unique vision and the creative "spark" of your project.</p>
+          <p class="lang-zh zh-block"><strong>它是如何运作的？</strong> 该助手完全依据我们《官方规则》和《任务文档》中定义的评审标准，分析您提交材料的结构和关键要素。它会根据我们的 10 项评审标准为评审官提供预评分，并为每项评分提供清晰的理由。至关重要的是，该助手不会自动淘汰任何项目；它的作用是为我们的专家做好前期铺垫，确保每一份提交的作品都能被看到并得到考量。这里没有所谓的“自动平均分”或由 AI 决定的最终成绩/排名。相反，这种综合分析能让人类评审官在打开每个项目时就拥有清晰的概览，从而将专业精力集中在评估你们独特的愿景和项目的创意“火花”上。</p>
+        </div>
+
+        <div class="bg-amber-50/60 border border-amber-200/80 rounded-xl p-5 space-y-3 mt-4">
+          <h3 class="font-bold text-slate-900 text-base">
+            <span class="lang-en block">💡 Our Top Tips for a successful submission:</span>
+            <span class="lang-zh zh-block block">💡 成功提交的独家贴士：</span>
+          </h3>
+          <div>
+            <p class="lang-en">To make the most of this edition and ensure your project stands out to both our experts and their new assistant, here are our Golden Rules for your deliverables:</p>
+            <p class="lang-zh zh-block">为了充分利用本届赛事的机会，并确保您的项目在我们的专家及其新助手面前脱颖而出，以下是针对提交成果的黄金法则：</p>
+          </div>
+
+          <ol class="list-decimal pl-5 space-y-3">
+            <li>
+              <div class="lang-en">
+                <strong>The 3-Slide Rule:</strong> You must submit exactly 3 slides (PDF or PPT) to explain your idea. Not more, not less!<br/>
+                Being concise is the key to an impactful project. Please <u>avoid</u> including video links in your deck, as they may not be taken into account during the review process.
+              </div>
+              <div class="lang-zh zh-block">
+                <strong>3 页幻灯片法则：</strong>您必须提交恰好 3 页幻灯片（PDF 或 PPT）来阐述您的创意。不多也不少！简洁是打造高影响力项目的关键。请<u>避免</u>在幻灯片中包含视频链接，因为在评审过程中这些链接可能不会被计入考量。
+              </div>
+            </li>
+            <li>
+              <div class="lang-en">
+                <strong>Master the 3-Minute Video:</strong> Your video (MP4) must be exactly 3 minutes. This is your stage! Make sure to:
+                <ul class="list-disc pl-5 mt-1 space-y-0.5">
+                  <li>Introduce your amazing Team of 3 and ensure everyone gets a chance to speak.</li>
+                  <li>Answer the 5 predefined questions related to the Brandstorm criteria.</li>
+                </ul>
+              </div>
+              <div class="lang-zh zh-block">
+                <strong>掌控 3 分钟视频：</strong>您的视频（MP4 格式）必须恰好为 3 分钟。这是你们的舞台！请务必：
+                <ul class="list-disc pl-5 mt-1 space-y-0.5">
+                  <li>介绍你们出色的 3 人团队，并确保每个人都有机会发言。</li>
+                  <li>回答与 Brandstorm 标准相关的 5 个预设问题。</li>
+                </ul>
+              </div>
+            </li>
+            <li>
+              <div class="lang-en"><strong>Keep the Human Touch:</strong> Technology streamlines the process, but your passion and unique vision are what will truly move our jury. Be bold and authentic!</div>
+              <div class="lang-zh zh-block"><strong>保持人文温度：</strong>技术简化了流程，但你们的热情和独特愿景才是真正打动评委团的关键。请大胆且真诚地展现自己！</div>
+            </li>
+          </ol>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 9/26 ==================== -->
+    <article class="page-card" id="page-9">
+      <span class="page-badge">9/26</span>
+
+      <div class="mt-2 space-y-4 text-sm text-slate-700">
+        <h2 class="section-title text-xl sm:text-2xl leading-snug">
+          <span class="lang-en block">L'ORÉAL DERMATOLOGICAL BEAUTY DIVISION PROFILE</span>
+          <span class="lang-zh block text-lg mt-1">欧莱雅皮肤科学美容部简介</span>
+        </h2>
+
+        <h3 class="text-base font-semibold text-slate-600 pl-2">
+          <span class="lang-en">I. &nbsp;Introduction</span>
+          <span class="lang-zh ml-2 text-slate-700">I. 简介</span>
+        </h3>
+
+        <div class="space-y-3.5">
+          <div>
+            <p class="lang-en">L'Oréal Brandstorm 2027 is brought to you in partnership with L'Oréal's Dermatological Beauty Division: the undisputed leader of dermocosmetics worldwide.</p>
+            <p class="lang-zh zh-block">2027 欧莱雅 Brandstorm 校园市场策划大赛由欧莱雅皮肤科学美容部（全球无可争议的功效性护肤品领导者）合作呈现。</p>
+          </div>
+          <div>
+            <p class="lang-en">L'Oréal Dermatological Beauty is shaping the future of beauty.</p>
+            <p class="lang-zh zh-block">欧莱雅皮肤科学美容部正在塑造美妆的未来。</p>
+          </div>
+          <div>
+            <p class="lang-en">Today, over 2.2 billion people live with a skin condition³, while aesthetics are booming with 850 million people planning to undergo aesthetic procedures⁴. This growth, fueled by increasing skin health concerns and consumer demand for professional expertise, has nearly doubled the dermo category's weight in beauty over the past few years. As the undisputed leaders with a 25.8% market share, L'Oréal Dermatological Beauty is driving this new beauty landscape.</p>
+            <p class="lang-zh zh-block">如今，全球有超过 22 亿人面临皮肤问题³，与此同时，医美行业蓬勃发展，有 8.5 亿人计划接受医美项目⁴。在人们对皮肤健康关注度日益提升以及消费者对专业权威需求的推动下，功效性护肤品类在过去几年中在美妆市场的占比几乎翻了一番。作为拥有 25.8% 市场份额的无可争议的领导者，欧莱雅皮肤科学美容部正在引领这一全新的美妆格局。</p>
+          </div>
+          <div>
+            <p class="lang-en">Powered by a complementary portfolio of five iconic brands, 3 of which are in the top 4 most prescribed brands by dermatologists, L'Oréal Dermatological Beauty's mission is to pioneer sustainable and life-changing solutions for all.</p>
+            <p class="lang-zh zh-block">依托五大互补的标志性品牌组合（其中 3 个位列皮肤科医生处方推荐量前四名），欧莱雅皮肤科学美容部的使命是为所有人开创可持续且改变生活的解决方案。</p>
+          </div>
+          <div>
+            <p class="lang-en">Thanks to its unique scientific leadership and long-term partnership with healthcare professionals worldwide, L'Oréal Dermatological Beauty offers advanced skin and haircare solutions tailored to every individual need, from skin pathologies to aesthetic well-being.</p>
+            <p class="lang-zh zh-block">凭借独特的科学领导力以及与全球医疗专业人士的长期合作，欧莱雅皮肤科学美容部提供量身定制的先进皮肤和头皮护理方案，满足从皮肤病理问题到医美健康的全方位个人需求。</p>
+          </div>
+          <div>
+            <p class="lang-en">Born in European pharmacies, where it helped create the dermocosmetic category, it expanded into broader channels like e-commerce, aesthetic clinics and drugstores.</p>
+            <p class="lang-zh zh-block">诞生于欧洲药房并助力开创了功效性护肤品类，如今已拓展至电商、医美诊所和药妆店等更广泛的渠道。</p>
+          </div>
+          <div>
+            <p class="lang-en">Because skin health should be a right, not a privilege, L'Oréal Dermatological Beauty pushes the boundaries of product performance and strives to make skin health accessible to everyone, everywhere.</p>
+            <p class="lang-zh zh-block">因为皮肤健康应该是一种权利，而非特权，欧莱雅皮肤科学美容部不断突破产品功效的边界，致力于让世界各地的每个人都能享有皮肤健康。</p>
+          </div>
+        </div>
+
+        <div class="footnote-area">
+          <div class="lang-en">
+            ³ The Lancet Global Health Metrics Volume 392, Issue 10159 p1789-1858 November 10, 2018.<br/>
+            ⁴ LDB Procedure Doers &amp; Intenders Sizing, 15 countries, 2024 vs 2022
+          </div>
+          <div class="lang-zh mt-1">
+            ³ 《柳叶刀》全球健康指标，第 392 卷，第 10159 期，第 1789-1858 页，2018 年 11 月 10 日。<br/>
+            ⁴ LDB 医美项目实施者与意向者规模调研，涵盖 15 个国家，2024 年对比 2022 年。
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 10/26 ==================== -->
+    <article class="page-card" id="page-10">
+      <span class="page-badge">10/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <h3 class="text-base font-semibold text-slate-600 pl-1">
+          <span class="lang-en">II. &nbsp;2025 full-year division performance and key numbers</span>
+          <span class="lang-zh block zh-block">II. 2025 年全年部门业绩与关键数据</span>
+        </h3>
+
+        <ul class="list-disc pl-6 space-y-2.5">
+          <li>
+            <span class="lang-en block"><strong>7.2B€ in Net Sales</strong> (passing the historic 7B€ milestone, with a sustained 26.1% operating margin⁵).</span>
+            <span class="lang-zh zh-block block"><strong>净销售额达 72 亿欧元</strong>（突破 70 亿欧元的历史性里程碑，营业利润率持续保持在 26.1%⁵）。</span>
+          </li>
+          <li>
+            <span class="lang-en block"><strong>25.8% Market Share in Dermocosmetics⁶</strong> (confirming our undisputed worldwide leadership, with 50% of the dermo market growth coming from L'Oréal Dermatological Beauty).</span>
+            <span class="lang-zh zh-block block"><strong>在功效性护肤品市场的份额达 25.8%⁶</strong>（印证了我们全球无可争议的领导地位，功效性护肤市场 50% 的增长来自欧莱雅皮肤科学美容部）。</span>
+          </li>
+          <li>
+            <span class="lang-en block">Growth of <strong>+5.5% like for like⁷</strong></span>
+            <span class="lang-zh zh-block block"><strong>同口径增长 +5.5%⁷</strong></span>
+          </li>
+          <li>
+            <span class="lang-en block"><strong>3 Billionaire Brands:</strong> La Roche-Posay, CeraVe, and SkinCeuticals.</span>
+            <span class="lang-zh zh-block block"><strong>3 个十亿欧元级品牌：</strong>理肤泉 (La Roche-Posay)、适乐肤 (CeraVe) 和修丽可 (SkinCeuticals)。</span>
+          </li>
+          <li>
+            <span class="lang-en block"><strong>320,000+ Healthcare Professionals</strong> reached globally⁸</span>
+            <span class="lang-zh zh-block block"><strong>全球触达超过 320,000 名医疗专业人士⁸</strong></span>
+          </li>
+          <li>
+            <span class="lang-en block"><strong>#1 in Medical Advocacy⁹</strong> with a 35% share of views of videos published by doctors online.</span>
+            <span class="lang-zh zh-block block"><strong>医学倡导度排名第一⁹</strong>，在医生在线发布的视频中占据 35% 的观看份额。</span>
+          </li>
+          <li>
+            <span class="lang-en block"><strong>No. 1 - leading in scientific publications¹⁰</strong></span>
+            <span class="lang-zh zh-block block"><strong>排名第一 —— 科学论文发表量领先¹⁰</strong></span>
+          </li>
+        </ul>
+
+        <h3 class="text-base font-semibold text-slate-600 pl-1 pt-2">
+          <span class="lang-en">III. &nbsp;Trusted brands</span>
+          <span class="lang-zh block zh-block">III. 值得信赖的品牌</span>
+        </h3>
+
+        <div class="space-y-3.5">
+          <div>
+            <p class="lang-en">L'Oréal Dermatological Beauty's competitive edge lies in a complementary portfolio of 5 trusted brands: <strong>La Roche-Posay, CeraVe, Vichy Laboratoires, SkinCeuticals</strong>, and <strong>SkinBetter Science</strong>. Together, they address a broad spectrum of skin and scalp needs, from everyday care and medical conditions to advanced aesthetic care, through a mix of accessible and premium offerings.</p>
+            <p class="lang-zh zh-block">欧莱雅皮肤科学美容部的竞争优势在于其由 5 个值得信赖的品牌组成的互补矩阵：<strong>理肤泉 (La Roche-Posay)、适乐肤 (CeraVe)、薇姿 (Vichy Laboratoires)、修丽可 (SkinCeuticals) 和 SkinBetter Science</strong>。通过大众与高端产品的结合，它们共同满足了从日常护理、医疗级皮肤问题到进阶医美护理的广泛皮肤与头皮需求。</p>
+          </div>
+          <div>
+            <p class="lang-en">As the world's most prescribed and dermatologist-recommended brands, backed by rigorous clinical science and strong healthcare professional partnerships, we continue to set the global benchmark for safety, efficacy, and everyday trust for millions of patients and consumers worldwide.</p>
+            <p class="lang-zh zh-block">作为全球处方率最高、最受皮肤科医生推荐的品牌，在严谨的临床科学和强大的医疗专业人士合作伙伴关系的支持下，我们持续为全球数百万患者和消费者树立安全、功效和日常信赖的全球标杆。</p>
+          </div>
+        </div>
+
+        <div class="footnote-area">
+          <div class="lang-en">
+            ⁵ Based on 2025 figures<br/>
+            ⁶ Internal medical beauty market estimation in value sell out, retail and medical dispensing, YTD25 Nov.<br/>
+            ⁷ Based on 2025 figures<br/>
+            ⁸ HealthCare Professionals: dermatologists, general practitioners, paediatricians, oncologists... (Source: Medical Dashboard)<br/>
+            ⁹ Measurement influencer Marketing / Traackr, DC360<br/>
+            ¹⁰ Scopus (2010–present). Dermo-cosmetic brand publications identified by affiliation or funding source.
+          </div>
+          <div class="lang-zh mt-1">
+            ⁵ 基于 2025 年数据<br/>
+            ⁶ 内部医美市场零售及医疗配药销售额估算，2025 年截至 11 月累计数据 (YTD25 Nov.)<br/>
+            ⁷ 基于 2025 年数据<br/>
+            ⁸ 医疗专业人士：皮肤科医生、全科医生、儿科医生、肿瘤科医生等（来源：Medical Dashboard）<br/>
+            ⁹ 影响力营销监测 / Traackr, DC360<br/>
+            ¹⁰ Scopus（2010 年至今）。按所属机构或资助来源识别的功效性护肤品牌出版物。
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 11/26 ==================== -->
+    <article class="page-card" id="page-11">
+      <span class="page-badge">11/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <h3 class="font-bold text-slate-900 text-base">
+          <span class="lang-en block">A closer look at L'Oréal Dermatological Beauty five iconic brands:</span>
+          <span class="lang-zh zh-block block">深入了解欧莱雅皮肤科学美容部五大标志性品牌：</span>
+        </h3>
+
+        <!-- La Roche-Posay -->
+        <div class="space-y-3">
+          <ul class="list-disc pl-5">
+            <li>
+              <p class="lang-en"><strong>La Roche-Posay:</strong> Founded in 1975, La Roche-Posay is the world's leading dermocosmetic brand, recommended by more than 100,000 dermatologists worldwide. From newborns to cancer patients, and from UV protection to repairing fragilized skin, La Roche-Posay advances dermatology by joining forces with the medical community. Its signature reflects its mission: <strong>Life-changing skincare, prescribed by dermatologists.</strong></p>
+              <p class="lang-zh zh-block"><strong>理肤泉 (La Roche-Posay)：</strong>创立于 1975 年，是全球领先的功效性护肤品牌，获得全球超过 100,000 名皮肤科医生的推荐。从新生儿到癌症患者，从紫外线防护到修护脆弱肌肤，理肤泉通过与医学界携手合作推动皮肤科学的发展。其品牌口号体现了品牌使命：<strong>改变生活的皮肤科学，皮肤科医生处方推荐。</strong></p>
+            </li>
+          </ul>
+
+          <!-- La Roche-Posay Visual Banner -->
+          <div class="max-w-lg mx-auto rounded-xl overflow-hidden border border-sky-200 bg-gradient-to-r from-sky-50 via-white to-sky-100 p-5 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xs">
+            <div>
+              <div class="text-lg font-extrabold tracking-wide text-slate-900">LA ROCHE POSAY</div>
+              <div class="text-[10px] tracking-widest text-slate-500 uppercase">Laboratoire Dermatologique</div>
+              <div class="mt-2 text-xs font-semibold text-sky-900">Life-changing skincare, prescribed by dermatologists</div>
+            </div>
+            <div class="flex items-center gap-3 shrink-0">
+              <div class="bg-slate-900 text-white px-3 py-2 rounded-lg text-center">
+                <div class="text-lg font-black leading-none">N°1</div>
+                <div class="text-[9px] uppercase mt-0.5 text-sky-300">Derm Brand</div>
+              </div>
+              <div class="bg-sky-600 text-white px-3 py-2 rounded-lg text-center">
+                <div class="text-sm font-bold leading-none">100,000+</div>
+                <div class="text-[9px] mt-0.5">Dermatologists</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- CeraVe -->
+        <div class="space-y-3 pt-2">
+          <ul class="list-disc pl-5">
+            <li>
+              <p class="lang-en"><strong>CeraVe:</strong> Founded in 2005 and acquired by L'Oréal in 2017, CeraVe is built on a clear mission: <strong>to provide therapeutic skincare for all.</strong> Developed with dermatologists from day one, the brand is anchored in true dermatological science, featuring three essential skin-identical ceramides.</p>
+              <p class="lang-zh zh-block"><strong>适乐肤 (CeraVe)：</strong>创立于 2005 年，并于 2017 年被欧莱雅收购，适乐肤肩负着明确的使命：<strong>为所有人提供修护型护肤方案。</strong>自创立第一天起便与皮肤科医生共同研发，品牌植根于真正的皮肤科学，主打三种肌肤同源必需神经酰胺。</p>
+              <p class="lang-en mt-2">Today, CeraVe is the #1 dermatologist-recommended skincare brand in the U.S., trusted by over 90,000 dermatologists across more than 100 countries. Beyond its medical rigor, CeraVe has also pioneered "medutainment" on social media to bring reliable dermatological knowledge to as many people as possible.</p>
+              <p class="lang-zh zh-block mt-2">如今，适乐肤是美国排名第一的皮肤科医生推荐护肤品牌，深受全球 100 多个国家超过 90,000 名皮肤科医生的信赖。除了严谨的医学专业性，适乐肤还在社交媒体上开创了“医学寓教于乐 (medutainment)”模式，将可靠的皮肤学知识传递给尽可能多的人。</p>
+            </li>
+          </ul>
+
+          <!-- CeraVe Visual Banner -->
+          <div class="max-w-lg mx-auto rounded-xl overflow-hidden border border-blue-200 bg-gradient-to-r from-blue-50 via-white to-blue-100 p-5 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-xs">
+            <div>
+              <div class="text-2xl font-extrabold text-[#005a9c]">CeraVe</div>
+              <div class="text-[10px] uppercase tracking-wider text-slate-500">Developed with Dermatologists</div>
+              <div class="mt-2 text-xs font-semibold text-slate-700">Therapeutic Skincare for All · 3 Essential Ceramides</div>
+            </div>
+            <div class="flex items-center gap-2.5 shrink-0">
+              <div class="bg-[#005a9c] text-white px-3 py-2 rounded-lg text-center">
+                <div class="text-base font-black leading-none">90K</div>
+                <div class="text-[9px] mt-0.5">Dermatologists</div>
+              </div>
+              <div class="bg-sky-700 text-white px-3 py-2 rounded-lg text-center">
+                <div class="text-base font-black leading-none">#1</div>
+                <div class="text-[9px] mt-0.5">Moisturiser Brand</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 12/26 ==================== -->
+    <article class="page-card" id="page-12">
+      <span class="page-badge">12/26</span>
+
+      <div class="mt-2 space-y-6 text-sm text-slate-700">
+        <!-- Vichy -->
+        <div class="space-y-3">
+          <ul class="list-disc pl-5">
+            <li>
+              <p class="lang-en"><strong>Vichy Laboratoires:</strong> Founded in 1931 by Dr. Prosper Haller, Vichy Laboratories is built on a foundational truth: <strong>la santé passe aussi par la peau ("health comes also through the skin")</strong>. Recommended by 80,000 dermatologists worldwide, Vichy's mission is to be the ultimate beauty brand for health performers.</p>
+              <p class="lang-zh zh-block"><strong>薇姿 (Vichy Laboratoires)：</strong>由 Prosper Haller 医生创立于 1931 年，薇姿建立在一个根本真理之上：<strong>la santé passe aussi par la peau（“健康亦源于肌肤”）</strong>。薇姿获得全球 80,000 名皮肤科医生推荐，其使命是成为追求健康表现人群的终极美妆品牌。</p>
+              <p class="lang-en mt-2">By uniting advanced topical skincare, nutricosmetics, and expert services, Vichy leverages the mind-body connection to deliver beauty from within, enhance skin longevity, and support biological age management.</p>
+              <p class="lang-zh zh-block mt-2">通过结合前沿的外用护肤品、口服美容营养品和专业服务，薇姿依托身心联结，由内而外焕发美感，延长肌肤健康寿命，并助力生理年龄管理。</p>
+            </li>
+          </ul>
+
+          <!-- Vichy Red Visual Banner -->
+          <div class="max-w-lg mx-auto rounded-xl overflow-hidden bg-gradient-to-r from-[#b91c1c] via-[#dc2626] to-[#991b1b] text-white p-5 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm">
+            <div>
+              <div class="text-2xl font-extrabold tracking-widest">VICHY</div>
+              <div class="text-xs font-medium text-red-100 mt-1">Health is vital. Start with your skin.</div>
+            </div>
+            <div class="text-right">
+              <div class="text-xs font-bold uppercase tracking-wider text-red-100">Recommended by 80,000 Dermatologists</div>
+              <div class="text-xl font-black mt-0.5">N°1 <span class="text-[11px] font-normal text-red-100">Dermatologist Recommended</span></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SkinCeuticals -->
+        <div class="space-y-3 pt-1">
+          <ul class="list-disc pl-5">
+            <li>
+              <p class="lang-en"><strong>SkinCeuticals:</strong> Founded in 1994, the brand is built on decades of antioxidant research. SkinCeuticals is the <strong>#1 medical aesthetic skincare brand worldwide</strong>. As the pioneer of integrated skincare, SkinCeuticals is devoted to producing advanced, clinically proven solutions that help prevent, protect, and correct visible signs of aging while supporting long-term skin health.</p>
+              <p class="lang-zh zh-block"><strong>修丽可 (SkinCeuticals)：</strong>创立于 1994 年，建立在数十年的抗氧化研究基础之上。修丽可是<strong>全球排名第一的医学美容护肤品牌</strong>。作为“整全护肤 (integrated skincare)”理念的先驱，修丽可致力于研发经临床验证的先进护肤方案，帮助预防、保护并改善可见的肌肤老化迹象，同时维护肌肤的长期健康。</p>
+              <p class="lang-en mt-2">Designed to complement the most advanced medical aesthetic procedures, SkinCeuticals' formulas are trusted by more than 13,000 dermatologists, plastic surgeons, and medical aesthetic professionals globally.</p>
+              <p class="lang-zh zh-block mt-2">修丽可的配方专为配合最先进的医美项目而设计，深受全球超过 13,000 名皮肤科医生、整形外科医生和医美专业人士的信赖。</p>
+            </li>
+          </ul>
+
+          <!-- SkinCeuticals Dark Visual Banner -->
+          <div class="max-w-lg mx-auto rounded-xl overflow-hidden bg-gradient-to-r from-slate-950 via-zinc-900 to-slate-900 text-white p-5 flex flex-col sm:flex-row items-center justify-between gap-4 shadow-sm border border-zinc-800">
+            <div>
+              <div class="text-lg font-light tracking-[0.22em] uppercase">SKINCEUTICALS</div>
+              <div class="text-[11px] text-zinc-400 mt-1">Pioneer of Integrated Skincare</div>
+            </div>
+            <div class="sm:text-right space-y-1">
+              <div class="text-sm font-bold text-white"><span class="text-lg font-black text-sky-400">#1</span> Medical Aesthetic Skincare Brand Worldwide</div>
+              <div class="text-[11px] text-zinc-400">#1 Vitamin C Serum Recommended by US Dermatologists</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 13/26 ==================== -->
+    <article class="page-card" id="page-13">
+      <span class="page-badge">13/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <!-- SkinBetter Science -->
+        <div class="space-y-3">
+          <ul class="list-disc pl-5">
+            <li>
+              <p class="lang-en"><strong>SkinBetter Science:</strong> SkinBetter Science was formed in 2016 to establish a new biotech-based paradigm in skincare, with a clear belief: <strong>skin health is wealth.</strong></p>
+              <p class="lang-zh zh-block"><strong>SkinBetter Science：</strong>成立于 2016 年，旨在建立基于生物科技的全新护肤范式，秉持清晰的信念：<strong>肌肤健康即财富。</strong></p>
+              <p class="lang-en mt-2">Recognized as the #1 dermatologist recommended retinoid brand, it grounds this ambition in an innovative approach built on three pillars: a technology pipeline of scientific innovation across multiple skincare categories; rigorous clinical substantiation of product safety and efficacy, supported by more than 56 clinical studies; and partnerships with dermatologists, plastic surgeons, and other healthcare professionals in the aesthetic medical community to deliver skincare solutions to their patients.</p>
+              <p class="lang-zh zh-block mt-2">作为公认排名第一的皮肤科医生推荐维 A 酸类（视黄醇类）品牌，该品牌将其宏伟目标扎根于三大支柱构成的创新路径：跨多个护肤品类的科研创新技术管线；由超过 56 项临床研究支持的严谨产品安全性与功效临床验证；以及与皮肤科医生、整形外科医生和医美领域其他医疗专业人士的合作，为患者提供护肤解决方案。</p>
+            </li>
+          </ul>
+
+          <!-- SkinBetter Visual Banner -->
+          <div class="max-w-lg mx-auto rounded-xl overflow-hidden bg-gradient-to-r from-stone-100 via-amber-50/60 to-stone-200 border border-stone-200 p-5 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <div>
+              <div class="text-xl font-light tracking-tight text-slate-800">skinbe<span class="font-bold">+</span>ter <span class="text-xs tracking-widest uppercase block -mt-1 text-slate-500">SCIENCE</span></div>
+              <div class="text-xs font-semibold text-slate-700 mt-1">Skin Health is Wealth</div>
+            </div>
+            <div class="sm:text-right">
+              <div class="text-sm font-bold text-amber-700">#1 Retinoid Brand</div>
+              <div class="text-[11px] text-slate-500">56+ Clinical Studies</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cultural Activations -->
+        <div class="pt-2 space-y-3">
+          <h3 class="font-bold text-slate-900 text-base">
+            <span class="lang-en block">Elevating Direct-to-Consumer engagement through bold cultural activations</span>
+            <span class="lang-zh zh-block block">通过大胆的文化营销活动提升直接面向消费者 (DTC) 的互动</span>
+          </h3>
+          <div>
+            <p class="lang-en">To maximize reach and relevance through cultural connection, our brands are engaging consumers directly. This shift brings greater creativity and stronger brand engagement.</p>
+            <p class="lang-zh zh-block">为了通过文化联结最大化触达范围与相关性，我们的品牌正直接与消费者展开互动。这一转变带来了更强的创造力和更深度的品牌粘性。</p>
+          </div>
+
+          <!-- La Roche-Posay Shadow Sponsor -->
+          <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center pt-1">
+            <div class="md:col-span-7">
+              <ul class="list-disc pl-5 space-y-1">
+                <li>
+                  <strong>La Roche-Posay:</strong>
+                  <ul class="list-[circle] pl-5 mt-1">
+                    <li>
+                      <p class="lang-en"><strong>La Roche-Posay sponsors Jannik Sinner's shadow:</strong> In a category-first move, La Roche-Posay partners with world #1 tennis champion Jannik Sinner to launch "Shadow Sponsor". The creative idea is simple but impactful: if you see your shadow, protect yourself. By turning a natural UV indicator into a powerful behavioral trigger for sun safety, the brand continues its 50-year fight against skin cancer and showcases its Anthelios range.</p>
+                      <p class="lang-zh zh-block"><strong>理肤泉赞助扬尼克·辛纳 (Jannik Sinner) 的影子：</strong>理肤泉开创品类先河，与世界排名第一的网球冠军扬尼克·辛纳合作推出“影子赞助商 (Shadow Sponsor)”活动。这一创意简单而富有冲击力：如果你看到了自己的影子，就请做好防晒。通过将自然的紫外线指示物转化为强有力的防晒行为触发点，品牌延续了其长达 50 年抗击皮肤癌的承诺，并重点展示了其特护清透防晒 (Anthelios) 系列。</p>
+                    </li>
+                  </ul>
+                </li>
+              </ul>
+            </div>
+            <div class="md:col-span-5">
+              <div class="rounded-xl overflow-hidden bg-gradient-to-br from-sky-800 via-cyan-800 to-slate-900 text-white p-4 shadow-sm">
+                <div class="flex justify-between items-start text-[10px] uppercase tracking-wider text-sky-200">
+                  <span>N°1 Derm Brand</span>
+                  <span class="font-bold text-white">LA ROCHE POSAY</span>
+                </div>
+                <div class="my-4 text-center">
+                  <div class="text-xs uppercase tracking-widest text-amber-300 font-bold">Shadow Sponsor</div>
+                  <div class="text-base font-extrabold mt-0.5">Jannik Sinner</div>
+                </div>
+                <div class="bg-amber-500/20 border border-amber-400/40 rounded-lg px-3 py-1.5 text-center text-[11px] font-semibold text-amber-200">
+                  ANTHELIOS UVMUNE 400 · RESISTS 2H AT 45°C
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 14/26 ==================== -->
+    <article class="page-card" id="page-14">
+      <span class="page-badge">14/26</span>
+
+      <div class="mt-2 space-y-6 text-sm text-slate-700">
+        <!-- CeraVe x Kevin Durant -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+          <div class="md:col-span-7">
+            <ul class="list-disc pl-5">
+              <li>
+                <strong>CeraVe:</strong>
+                <ul class="list-[circle] pl-5 mt-1">
+                  <li>
+                    <p class="lang-en"><strong>NBA x Kevin Durant partnership:</strong> CeraVe's partnership with NBA superstar Kevin Durant became the brand's most successful organic campaign in history, generating 85 million organic video views and over 4 billion PR impressions. By addressing neglected body skin and changing male behavior around moisturizing, the campaign turned viral moments into powerful clinical proof.</p>
+                    <p class="lang-zh zh-block"><strong>NBA x 凯文·杜兰特 (Kevin Durant) 合作：</strong>适乐肤与 NBA 巨星凯文·杜兰特的合作成为品牌历史上最成功的自然流量营销活动，收获了 8500 万次自然视频播放量和超过 40 亿次公关曝光。通过关注常被忽视的身体肌肤并改变男性的保湿习惯，该活动将病毒式传播的瞬间转化为强有力的临床实证。</p>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+          <div class="md:col-span-5">
+            <div class="rounded-xl overflow-hidden bg-gradient-to-br from-sky-100 via-white to-blue-100 border border-blue-200 p-4 text-center">
+              <div class="text-right text-xs font-extrabold text-[#005a9c]">CeraVe</div>
+              <div class="text-lg font-black text-[#005a9c] leading-tight mt-1">THE NEW FACE OF LEGS</div>
+              <div class="text-xs font-semibold text-slate-600 mt-1">NBA × Kevin Durant</div>
+              <div class="mt-3 flex justify-center gap-2 text-[10px] font-bold">
+                <span class="bg-[#005a9c] text-white px-2.5 py-1 rounded-full">85M Views</span>
+                <span class="bg-sky-700 text-white px-2.5 py-1 rounded-full">4B+ Impressions</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vichy x PSG -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+          <div class="md:col-span-7">
+            <ul class="list-disc pl-5">
+              <li>
+                <strong>Vichy Laboratoires:</strong>
+                <ul class="list-[circle] pl-5 mt-1">
+                  <li>
+                    <p class="lang-en"><strong>Vichy Laboratoires &amp; Paris Saint-Germain partnership:</strong> Building upon its successful collaboration with midfielder and Global Brand Ambassador Vitinha, Vichy Laboratoires is proud to announce its new role as the Official Skincare and Haircare Partner of Paris Saint-Germain Men's First Team. Spanning two seasons, from 2026 to 2028, this alliance brings together elite athletic performance and dermatological science.</p>
+                    <p class="lang-zh zh-block"><strong>薇姿与巴黎圣日耳曼足球俱乐部 (PSG) 合作：</strong>继与中场球员兼全球品牌大使维蒂尼亚 (Vitinha) 成功合作之后，薇姿自豪地宣布成为巴黎圣日耳曼男子一线队的官方护肤与护发合作伙伴。该合作横跨 2026 年至 2028 年两个赛季，将顶尖运动表现与皮肤科学融为一体。</p>
+                  </li>
+                </ul>
+              </li>
+            </ul>
+          </div>
+          <div class="md:col-span-5">
+            <div class="rounded-xl overflow-hidden bg-gradient-to-br from-[#991b1b] via-[#b91c1c] to-[#1e3a8a] text-white p-4 text-center shadow-sm">
+              <div class="text-xs font-bold tracking-widest uppercase">VICHY &nbsp;|&nbsp; PARIS SAINT-GERMAIN</div>
+              <div class="text-[10px] uppercase tracking-wider text-red-200 mt-1">Official Partner · 2026–2028</div>
+              <div class="mt-3 text-xs font-medium text-white/90">Official Skincare &amp; Haircare Partner of PSG Men's First Team</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- SkinCeuticals x Scuderia Ferrari HP -->
+        <div class="space-y-3">
+          <ul class="list-disc pl-5">
+            <li>
+              <strong>SkinCeuticals:</strong>
+              <ul class="list-[circle] pl-5 mt-1">
+                <li>
+                  <p class="lang-en"><strong>Global partnership with Scuderia Ferrari HP:</strong> As the Official Skincare Partner of Scuderia Ferrari HP, SkinCeuticals merges decades of advanced clinical innovation with the pinnacle of motorsport engineering. Through multi-year global campaigns and dynamic digital storytelling, the brand amplifies its leadership in high-performance beauty and medical skin optimization for a broader, highly engaged audience.</p>
+                  <p class="lang-zh zh-block"><strong>与法拉利惠普车队 (Scuderia Ferrari HP) 达成全球合作：</strong>作为法拉利惠普车队的官方护肤合作伙伴，修丽可将数十年的前沿临床创新与赛车工程的巅峰技术相结合。通过为期多年的全球营销活动和生动的数字化叙事，品牌向更广泛、高粘性的受众进一步强化了其在高性能美妆和医学级肌肤优化领域的领导地位。</p>
+                </li>
+              </ul>
+            </li>
+          </ul>
+
+          <div class="max-w-lg mx-auto rounded-xl overflow-hidden bg-gradient-to-r from-black via-red-950 to-black border border-red-900/60 p-5 text-center text-white relative">
+            <div class="h-0.5 w-full bg-gradient-to-r from-transparent via-red-500 to-transparent mb-3"></div>
+            <div class="text-sm font-bold tracking-[0.2em] uppercase">SKINCEUTICALS × SCUDERIA FERRARI HP</div>
+            <div class="text-[11px] text-red-300 mt-1">Official Skincare Partner · High-Performance Beauty</div>
+            <div class="h-0.5 w-full bg-gradient-to-r from-transparent via-red-500 to-transparent mt-3"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 15/26 ==================== -->
+    <article class="page-card" id="page-15">
+      <span class="page-badge">15/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <!-- SkinBetter Science Hollywood -->
+        <ul class="list-disc pl-5">
+          <li>
+            <strong>SkinBetter Science:</strong>
+            <ul class="list-[circle] pl-5 mt-1">
+              <li>
+                <p class="lang-en"><strong>SkinBetter Science brings skincare expertise to Hollywood's biggest moments:</strong> SkinBetter Science has brought its skincare expertise into high-profile cultural moments through red-carpet skin-prep for Suki Waterhouse and Sarah Paulson at the Met Gala and Linda Cardellini at the Emmys. The brand extended that presence at The Hollywood Reporter's inaugural A-List Aesthetics event, presented with SkinCeuticals, joining a conversation about the practitioners and innovations shaping aesthetics and longevity in Hollywood.</p>
+                <p class="lang-zh zh-block"><strong>SkinBetter Science 将专业护肤带入好莱坞最盛大的时刻：</strong>SkinBetter Science 通过在 Met Gala 为苏琪·沃特豪斯 (Suki Waterhouse) 和莎拉·保罗森 (Sarah Paulson)、以及在艾美奖为琳达·卡德里尼 (Linda Cardellini) 提供红毯前妆前护肤，将其专业护肤实力融入备受瞩目的文化盛事。品牌还将其影响力延伸至《好莱坞报道者》与修丽可联合举办的首届“A-List Aesthetics”盛典，共同探讨塑造好莱坞医美与抗衰长寿领域的从业者与创新成果。</p>
+              </li>
+            </ul>
+          </li>
+        </ul>
+
+        <!-- IV. Unique medical leadership -->
+        <h3 class="text-base font-semibold text-slate-600 pt-2">
+          <span class="lang-en">IV. &nbsp;Unique medical leadership &amp; relationship with healthcare professionals</span>
+          <span class="lang-zh block zh-block">IV. 独特的医学领导力及与医疗专业人士的关系</span>
+        </h3>
+
+        <div>
+          <p class="lang-en">L'Oréal Dermatological Beauty has a unique relationship with the medical community.</p>
+          <p class="lang-zh zh-block">欧莱雅皮肤科学美容部与医学界保持着独一无二的合作关系。</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-start">
+          <div class="md:col-span-8 space-y-3">
+            <ul class="list-disc pl-5 space-y-3">
+              <li>
+                <p class="lang-en"><strong>An unmatched medical network:</strong> we reach an extensive, growing network of over 320,000 global healthcare professionals (dermatologists, paediatricians, aesthetic clinics, hospitals, scientific KOLs...). Supporting them in their practice with digital plus face-to-face education and clinical updates, therefore enabling them to best support their patients.</p>
+                <p class="lang-zh zh-block"><strong>无与伦比的医疗网络：</strong>我们触达了一个庞大且不断扩大的全球网络，涵盖超过 320,000 名医疗专业人士（皮肤科医生、儿科医生、医美诊所、医院、科研 KOL 等）。我们通过线上结合线下的教育培训和临床前沿资讯支持他们的执业，从而使他们能够更好地服务患者。</p>
+              </li>
+              <li>
+                <p class="lang-en"><strong>Prescription &amp; Clinic Leadership:</strong> our portfolio has reinforced its global leadership across both prescription and dispensing channels. L'Oréal Dermatological Beauty has three of the top four most-prescribed brands by dermatologists worldwide: La Roche-Posay (#1), Vichy Laboratoires (#2), and CeraVe (#4), while leading dispensing clinics with SkinCeuticals (#1) and SkinBetter Science (#3).</p>
+                <p class="lang-zh zh-block"><strong>处方与诊所渠道的领导地位：</strong>我们的品牌组合巩固了在处方和诊所配药渠道的全球领导地位。全球皮肤科医生处方推荐量前四的品牌中，欧莱雅皮肤科学美容部占据三席：理肤泉（第 1）、薇姿（第 2）和适乐肤（第 4）；同时在诊所配药渠道中，修丽可（第 1）和 SkinBetter Science（第 3）也处于领先地位。</p>
+              </li>
+            </ul>
+          </div>
+          <!-- Right Doctor Portrait Card -->
+          <div class="md:col-span-4">
+            <div class="rounded-xl bg-gradient-to-b from-slate-100 to-slate-200 border border-slate-200 p-5 flex flex-col items-center justify-center text-center min-h-[220px]">
+              <div class="w-16 h-16 rounded-full bg-white shadow-sm flex items-center justify-center text-[#005f73] mb-3">
+                <svg class="w-9 h-9" fill="none" stroke="currentColor" stroke-width="1.8" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 4.5v15m7.5-7.5h-15" />
+                </svg>
+              </div>
+              <div class="text-xl font-extrabold text-[#005f73]">320,000+</div>
+              <div class="text-xs font-semibold text-slate-700 mt-1">Global Healthcare Professionals</div>
+              <div class="text-[11px] text-slate-500 mt-0.5">全球医疗专业人士网络</div>
+            </div>
+          </div>
+        </div>
+
+        <ul class="list-disc pl-5">
+          <li>
+            <p class="lang-en"><strong>Scientific Authority &amp; Research Powerhouse:</strong> L'Oréal Dermatological Beauty is N°1 in scientific publications with over 350 publications since 2010. We back our claims with hundreds of clinical studies and congress posters, and also invest in research to better understand the impact of various skin pathologies on quality of life.</p>
+            <p class="lang-zh zh-block"><strong>科学权威与科研重镇：</strong>欧莱雅皮肤科学美容部在科学论文发表量上排名第一，自 2010 年以来已发表超过 350 篇论文。我们以数百项临床研究和学术会议海报支持产品宣称，并持续投入研究，以更深入地了解各种皮肤病理问题对生活质量的影响。</p>
+          </li>
+        </ul>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 16/26 ==================== -->
+    <article class="page-card" id="page-16">
+      <span class="page-badge">16/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <h3 class="text-base font-semibold text-slate-600">
+          <span class="lang-en">V. &nbsp;Digital leadership</span>
+          <span class="lang-zh block zh-block">V. 数字化领导力</span>
+        </h3>
+
+        <ul class="list-disc pl-5 space-y-4">
+          <li>
+            <p class="lang-en"><strong>E-Commerce &amp; Online Scale:</strong> Our e-commerce grew double digit in 2025, significantly outperforming the market. Across Indirect e-commerce, this success is anchored in bringing our dermatological authority to life through accessible patient user journeys.</p>
+            <p class="lang-zh zh-block"><strong>电商与线上规模：</strong>2025 年，我们的电商业务实现双位数增长，显著跑赢大盘。在间接电商渠道中，这一成功植根于通过便捷的患者用户旅程，将我们的皮肤学权威性落到实处。</p>
+
+            <!-- SkinCeuticals Website Mockup Card -->
+            <div class="my-4 max-w-md mx-auto rounded-xl overflow-hidden border border-slate-200 shadow-xs">
+              <div class="bg-slate-900 text-white px-4 py-2 text-[10px] tracking-widest flex justify-between">
+                <span>SKINCEUTICALS</span>
+                <span class="text-slate-400">BUILD MY ROUTINE</span>
+              </div>
+              <div class="bg-white p-4 flex items-center justify-between gap-4">
+                <div>
+                  <div class="text-xs font-bold text-slate-900">Advanced Routine Builder</div>
+                  <div class="text-[11px] text-slate-500 mt-0.5">Achieve visible results with a personalized SkinCeuticals routine.</div>
+                  <span class="inline-block mt-2 bg-slate-900 text-white text-[10px] font-semibold px-3 py-1 rounded">BEGIN ASSESSMENT</span>
+                </div>
+                <div class="w-16 h-16 rounded-lg bg-amber-900/15 border border-amber-700/20 flex items-center justify-center text-xs font-bold text-amber-900 shrink-0">C E<br/>FERULIC</div>
+              </div>
+            </div>
+          </li>
+
+          <li>
+            <p class="lang-en"><strong>Navigating truth and trust:</strong> Today's digital landscape has empowered consumers like never before, giving them direct access to ingredient transparency, education, and proactive skincare guidance. Simultaneously, the AI revolution is rapidly transforming how people seek information. With 230 million weekly health queries on ChatGPT, and 91% of healthcare professionals using medical LLMs such as OpenEvidence in clinical settings, AI is acting as a 24/7 skincare advisor, fundamentally rewriting how dermatological health decisions are made.</p>
+            <p class="lang-zh zh-block"><strong>驾驭真相与信任：</strong>当今的数字格局以前所未有的方式赋能消费者，使他们能够直接获取成分透明度、科普教育和主动的护肤指导。与此同时，人工智能革命正在迅速改变人们获取信息的方式。ChatGPT 每周产生 2.3 亿次健康相关查询，91% 的医疗专业人士在临床环境中使用 OpenEvidence 等医学大语言模型，AI 正充当着全天候 24/7 的护肤顾问，从根本上改写皮肤健康决策的制定方式。</p>
+          </li>
+
+          <li>
+            <p class="lang-en"><strong>Disrupting the Language of Skincare via Medical Advocacy:</strong> As a recognized leader in medical advocacy, L'Oréal Dermatological Beauty is holding a #1 position share of views on doctor-published videos in 2025¹¹.</p>
+            <p class="lang-zh zh-block"><strong>通过医学倡导重塑护肤话语体系：</strong>作为公认的医学倡导领导者，欧莱雅皮肤科学美容部在 2025 年医生发布的视频观看量份额中位居第一¹¹。</p>
+          </li>
+        </ul>
+
+        <h2 class="section-title text-xl pt-3">
+          <span class="lang-en block">ABOUT THE DERMOCOSMETIC MARKET</span>
+          <span class="lang-zh block text-lg mt-0.5">关于功效性护肤品市场</span>
+        </h2>
+
+        <h3 class="text-base font-semibold text-slate-600">
+          <span class="lang-en">I. &nbsp;Size</span>
+          <span class="lang-zh ml-2 text-slate-700">I. 市场规模</span>
+        </h3>
+
+        <div class="space-y-3">
+          <div>
+            <p class="lang-en">Over the past decade, dermocosmetics have significantly increased their share of the global beauty market. Dermo suncare has also become a major segment of the suncare and skincare categories. The global dermocosmetic market has grown substantially in recent years.</p>
+            <p class="lang-zh zh-block">过去十年间，功效性护肤品在全球美妆市场中的份额显著提升。功效型防晒也已成为防晒和护肤品类中的重要细分市场。近年来，全球功效性护肤品市场实现了大幅增长。</p>
+          </div>
+          <div>
+            <p class="lang-en">This growth is propelled by two major long-term growth engines:</p>
+            <p class="lang-zh zh-block">这一增长由两大长期增长引擎驱动：</p>
+          </div>
+        </div>
+
+        <div class="footnote-area">
+          <div class="lang-en">¹¹ LDB Medfluencer Index 2.0 Traackr, ytd july 2026.</div>
+          <div class="lang-zh mt-0.5">¹¹ LDB Medfluencer Index 2.0 Traackr，截至 2026 年 7 月累计数据。</div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 17/26 ==================== -->
+    <article class="page-card" id="page-17">
+      <span class="page-badge">17/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <div class="space-y-3.5">
+          <div>
+            <p class="lang-en"><strong>The Rise of Skin Pathologies:</strong> Over 2.2 billion people globally live with skin conditions¹² (acne, eczema, pigmentary disorders, etc.). These issues are on a constant rise due to modern stressors, pollution, and global warming.</p>
+            <p class="lang-zh zh-block"><strong>皮肤病理问题的增加：</strong>全球有超过 22 亿人面临皮肤问题¹²（痤疮、湿疹、色素沉着障碍等）。由于现代压力源、环境污染和全球变暖，这些问题正呈持续上升趋势。</p>
+          </div>
+          <div>
+            <p class="lang-en"><strong>The Boom in Aesthetics:</strong> In 2024, there were 450M aesthetic "Doers" and 850M "Intenders" looking to undergo non-invasive procedures.¹³ Aesthetic procedures do not replace skincare; in fact, "Doers" spend more on skincare than non-doers to prepare, protect, and repair their skin before and after treatments.</p>
+            <p class="lang-zh zh-block"><strong>医美行业的蓬勃发展：</strong>2024 年，全球有 4.5 亿名医美“实施者 (Doers)”和 8.5 亿名计划接受非侵入性医美项目的“意向者 (Intenders)”¹³。医美项目并不会取代日常护肤；事实上，“实施者”在护肤品上的花费高于非实施者，用于在术前和术后准备、保护和修护肌肤。</p>
+          </div>
+        </div>
+
+        <h3 class="text-base font-semibold text-slate-600 pt-1">
+          <span class="lang-en">II. &nbsp;Populations</span>
+          <span class="lang-zh ml-2 text-slate-700">II. 目标人群</span>
+        </h3>
+
+        <ul class="list-disc pl-5 space-y-2.5">
+          <li>
+            <p class="lang-en"><strong>Gen Z:</strong> Representing 32% of the world's population¹⁴, Gen Z uses cleansers and sun care at a much higher rate than older generations.</p>
+            <p class="lang-zh zh-block"><strong>Z 世代 (Gen Z)：</strong>占全球人口的 32%¹⁴，Z 世代使用洁面产品和防晒产品的比例远高于年长世代。</p>
+          </li>
+          <li>
+            <p class="lang-en"><strong>Boomers:</strong> Boomers are twice as likely to have skin issues (senile xerosis, extreme dryness, hyperpigmentation, hair loss)¹⁵ but currently represent a minority of L'Oréal Dermatological Beauty users. This is a massive opportunity for targeted, high-tolerance solutions.</p>
+            <p class="lang-zh zh-block"><strong>婴儿潮一代 (Boomers)：</strong>出现皮肤问题（老年性皮肤干燥症、极度干燥、色素沉着过度、脱发）的概率是其他人群的两倍¹⁵，但目前在欧莱雅皮肤科学美容部用户中仅占少数。这为针对性、高耐受性的解决方案提供了巨大机遇。</p>
+          </li>
+          <li>
+            <p class="lang-en"><strong>Men:</strong> Men represent 50% of the population but only 25% of beauty consumers¹⁶. They suffer from specific skin issues (sebum, acne, dandruff) and prefer gender-neutral, highly efficient, problem-solving products.</p>
+            <p class="lang-zh zh-block"><strong>男性：</strong>男性占全球人口的 50%，但仅占美妆消费者的 25%¹⁶。他们面临特定的皮肤问题（出油、痤疮、头屑），并偏好中性风、高效、能解决实际问题的产品。</p>
+          </li>
+          <li>
+            <p class="lang-en"><strong>Emerging Markets:</strong> By 2030, emerging markets will represent 50%¹⁷ of the world's population. Extreme climate conditions, pollution, and high UV exposure make accessible dermo-cosmetics a vital public health need.</p>
+            <p class="lang-zh zh-block"><strong>新兴市场：</strong>到 2030 年，新兴市场将占全球人口的 50%¹⁷。极端气候条件、环境污染和高紫外线暴露使平价易得的功效性护肤品成为一项至关重要的公共卫生需求。</p>
+          </li>
+        </ul>
+
+        <h2 class="section-title text-xl pt-3">
+          <span class="lang-en block">KEY TRENDS IMPACTING THE DERMOCOSMETIC MARKET</span>
+          <span class="lang-zh block text-lg mt-0.5">影响功效性护肤品市场的关键趋势</span>
+        </h2>
+
+        <h3 class="text-base font-semibold text-slate-600">
+          <span class="lang-en">I. &nbsp;2025 full-year macro dermocosmetic social trends</span>
+          <span class="lang-zh block zh-block">I. 2025 年全年宏观功效性护肤社会趋势</span>
+        </h3>
+
+        <div>
+          <p class="lang-en">The dermocosmetic market is evolving in response to changing consumer needs, values and behaviors. From skin-first beauty and inclusive care to personalized, science-led solutions, these social trends are creating new opportunities for the category.</p>
+          <p class="lang-zh zh-block">功效性护肤品市场正随着消费者需求、价值观和行为的变化而不断演进。从“护肤优先”的美妆理念、包容性护理到个性化、科学主导的解决方案，这些社会趋势正在为该品类创造新的机遇。</p>
+        </div>
+
+        <div class="footnote-area">
+          <div class="lang-en">
+            ¹² The Lancet Global Health Metrics Volume 392, Issue 10159 p1789-1858 November 10, 2018.<br/>
+            ¹³ LDB Procedure Doers &amp; Intenders Sizing, 15 countries, 2024 vs 2022<br/>
+            ¹⁴ Usage Tracker &nbsp;|&nbsp; ¹⁵ Burden of Skin Prevalence Study (2010) &nbsp;|&nbsp; ¹⁶ Kantar Worldpanel &nbsp;|&nbsp; ¹⁷ Brookings Institute 2021
+          </div>
+          <div class="lang-zh mt-1">
+            ¹² 《柳叶刀》全球健康指标，第 392 卷，第 10159 期，第 1789-1858 页，2018 年 11 月 10 日。<br/>
+            ¹³ LDB 医美项目实施者与意向者规模调研，15 个国家，2024 年对比 2022 年。<br/>
+            ¹⁴ Usage Tracker（使用习惯追踪调研） | ¹⁵ 皮肤病患病率负担研究 (2010) | ¹⁶ 凯度消费者指数 | ¹⁷ 布鲁金斯学会 2021
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 18/26 ==================== -->
+    <article class="page-card" id="page-18">
+      <span class="page-badge">18/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <div>
+          <p class="lang-en">Here are a few of the shifts shaping its future:</p>
+          <p class="lang-zh zh-block">以下是正在塑造其未来的几大转变：</p>
+        </div>
+
+        <!-- Recreated Infographic: MACRO DERMO SOCIAL TRENDS FY2025 -->
+        <div class="rounded-xl bg-black text-white p-4 sm:p-5 shadow-md">
+          <div class="text-center mb-4">
+            <div class="text-[10px] tracking-[0.2em] uppercase text-slate-300">L'ORÉAL Dermatological Beauty</div>
+            <div class="text-base sm:text-xl font-black tracking-tight mt-0.5">
+              MACRO DERMO SOCIAL TRENDS <span class="text-blue-500">FY2025</span>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-2.5 text-[11px] leading-snug">
+            <!-- Col 1 -->
+            <div class="bg-white text-slate-800 rounded-lg p-3 flex flex-col gap-2">
+              <div class="font-extrabold text-blue-700 text-center uppercase text-[11px]">
+                <span class="lang-en block">FLAWLESS SKIN-FIRST BEAUTY STATEMENT</span>
+                <span class="lang-zh block mt-0.5 text-slate-900">无瑕“护肤优先”美妆宣言</span>
+              </div>
+              <div class="border-t border-slate-200 pt-2 space-y-1.5">
+                <p class="lang-en">My skin quality signals my health, my beauty &amp; who I am before makeup. <strong>Shift in 'Glow'</strong>: volume, skin barrier, skin health &amp; deep moisturization. <strong>K-Beauty</strong> pushes standards of hyper ingredients &amp; experience.</p>
+                <p class="lang-zh text-slate-700">肤质彰显健康、美丽与自我；“光泽感”拓宽至饱满度、屏障健康与深层保湿；韩妆推高高效成分与体验标准。</p>
+              </div>
+            </div>
+            <!-- Col 2 -->
+            <div class="bg-white text-slate-800 rounded-lg p-3 flex flex-col gap-2">
+              <div class="font-extrabold text-blue-700 text-center uppercase text-[11px]">
+                <span class="lang-en block">AUGMENTED PERFORMANCE</span>
+                <span class="lang-zh block mt-0.5 text-slate-900">增强型功效表现</span>
+              </div>
+              <div class="border-t border-slate-200 pt-2 space-y-1.5">
+                <p class="lang-en">MedTech &amp; Biotech brings new possibilities. <strong>Medicalized skincare</strong> inspired by procedures &amp; AI. <strong>Bio-intelligence</strong> works with my skin's biology for long-term health &amp; lasting results.</p>
+                <p class="lang-zh text-slate-700">医疗与生物科技带来新可能；受医美与 AI 启发的医学化护肤；顺应肌肤生物学机制实现长效健康的生物智能。</p>
+              </div>
+            </div>
+            <!-- Col 3 -->
+            <div class="bg-white text-slate-800 rounded-lg p-3 flex flex-col gap-2">
+              <div class="font-extrabold text-blue-700 text-center uppercase text-[11px]">
+                <span class="lang-en block">POST-NATURAL ERA</span>
+                <span class="lang-zh block mt-0.5 text-slate-900">后自然时代</span>
+              </div>
+              <div class="border-t border-slate-200 pt-2 space-y-1.5">
+                <p class="lang-en">High performance vs. low stakes. <strong>Stealth Rejuvenation</strong> ("I woke up like this"). <strong>Regenerative Aesthetics</strong>: hack my own renewal capabilities. <strong>Facial Sculpting</strong>: subtle refinement over artificial over-correction.</p>
+                <p class="lang-zh text-slate-700">追求高功效与低风险；“隐形年轻化（天生好皮肤感）”、再生医学美容（激活自身修护力）及微调塑形取代人工过度矫正。</p>
+              </div>
+            </div>
+            <!-- Col 4 -->
+            <div class="bg-white text-slate-800 rounded-lg p-3 flex flex-col gap-2">
+              <div class="font-extrabold text-blue-700 text-center uppercase text-[11px]">
+                <span class="lang-en block">PERFORMANCE &amp; IDENTITY</span>
+                <span class="lang-zh block mt-0.5 text-slate-900">功效与身份认同</span>
+              </div>
+              <div class="border-t border-slate-200 pt-2 space-y-1.5">
+                <p class="lang-en">Hair &amp; scalp follows skincare trends. <strong>Scalp is the new Skin</strong>: long-term health as goal. <strong>Hair is Who I am</strong>: made for me, my ethnicity &amp; my hair type.</p>
+                <p class="lang-zh text-slate-700">护发与头皮护理紧随护肤趋势；“头皮即新肌肤”（以长期健康为目标）；追求契合自身种族与发质的专属护理。</p>
+              </div>
+            </div>
+            <!-- Col 5 -->
+            <div class="bg-white text-slate-800 rounded-lg p-3 flex flex-col gap-2">
+              <div class="font-extrabold text-blue-700 text-center uppercase text-[11px]">
+                <span class="lang-en block">ANYTIME, ANYWHERE FOR EVERYONE</span>
+                <span class="lang-zh block mt-0.5 text-slate-900">随时随地，惠及所有人</span>
+              </div>
+              <div class="border-t border-slate-200 pt-2 space-y-1.5">
+                <p class="lang-en">2025 year of sun stretching to more categories, occasions &amp; inclusivity. <strong>Skin &amp; Makeup Hybrids</strong>: benefits beyond basic protection. <strong>SPF for everyone</strong>: Scalp, Lips &amp; Skin Tones.</p>
+                <p class="lang-zh text-slate-700">防晒拓展至更多品类、场景与肤色包容性；护肤与彩妆融合；面向头皮、唇部及全肤色的全民防晒。</p>
+              </div>
+            </div>
+          </div>
+          <div class="text-right text-[9px] text-slate-400 mt-2">semantiweb¹⁸</div>
+        </div>
+
+        <h3 class="text-base font-semibold text-slate-600 pt-2">
+          <span class="lang-en">II. &nbsp;The age of aesthetics</span>
+          <span class="lang-zh ml-2 text-slate-700">II. 医美时代</span>
+        </h3>
+
+        <div class="space-y-3.5">
+          <div>
+            <p class="lang-en">The popularity of aesthetic treatments is growing everywhere in the world. In the most developed countries, up to one in three consumers has undertaken a procedure¹⁹, with more men and young consumers wanting to prevent signs of aging. In the Dermatological Beauty Division, we leverage the complementarity between topicals and procedures to set new standards of beauty performance. This is what we call integrated skincare. Aesthetic treatments address both cosmetic desires and dermatological conditions like acne scarring. They are driving a strong demand for highly efficient products used before and after treatments.</p>
+            <p class="lang-zh zh-block">医美项目在全球各地日益普及。在最发达的国家，多达三分之一的消费者曾接受过医美项目¹⁹，越来越多的男性和年轻消费者希望预防衰老迹象。在皮肤科学美容部，我们利用外用护肤品与医美项目的互补性，树立美妆功效的新标准。这就是我们所说的“整全护肤”。医美项目既满足美容诉求，也解决痤疮疤痕等皮肤病理问题，从而推动了对术前和术后高效护肤产品的强劲需求。</p>
+          </div>
+          <div>
+            <p class="lang-en">As the global dermocosmetics leader, underpinned by unique partnerships with world-renowned aesthetic dermatologists as well as state-of-the-art clinical proofs, we are uniquely positioned to capitalise on the fast-growing professional aesthetic market. Globally, SkinCeuticals is recognised as the number one medical aesthetic brand, with SkinBetter Science ranked third²⁰. SkinCeuticals' recent A.G.E. Interrupter Ultra Serum is a double-patented formula that provides visible lift and was tested on GLP-1 patients as a regimen with A.G.E. Interrupter Advanced Cream to address the "Ozempic face" - the sagging effect following rapid weight loss of patients undergoing GLP-1 treatment²¹. This underscores our commitment to accompany dermatologists to help them better serve their patients.</p>
+            <p class="lang-zh zh-block">作为全球功效性护肤品领导者，依托与世界知名医美皮肤科医生的独特合作关系以及最前沿的临床实证，我们在快速增长的专业医美市场中占据了得天独厚的优势。在全球范围内，修丽可被公认为排名第一的医学美容品牌，SkinBetter Science 位列第三²⁰。修丽可近期推出的 A.G.E. 抗糖紧致精华采用双专利配方，可提供肉眼可见的提拉效果，并与 A.G.E. 抗糖面霜组成护肤方案在 GLP-1 用药患者身上进行了测试，以应对“司美格鲁肽脸 (Ozempic face)”——即接受 GLP-1 治疗的患者在快速减重后出现的面部松弛现象²¹。这凸显了我们陪伴皮肤科医生、助力其更好服务患者的坚定承诺。</p>
+          </div>
+        </div>
+
+        <div class="footnote-area">
+          <div class="lang-en">
+            ¹⁸ semantiweb<br/>
+            ¹⁹ L'Oréal Dermatological Beauty Doers &amp; Intenders Sizing, 14 countries 2024 vs 2022<br/>
+            ²⁰ Kline FY25 publication, USA+China+Europe, Medical Care providers, in sale-in value<br/>
+            ²¹ Moradi, Amir et al: "Clinical Efficacy of a Flavo-Proxylane Topical Regimen Pre- and Post-Ultrasound Procedure for Subjects Undergoing Glucagon-Like Peptide-1 (GLP-1) Receptor Agonist Therapy." Poster: P0689.
+          </div>
+          <div class="lang-zh mt-1">
+            ¹⁸ semantiweb | ¹⁹ 欧莱雅皮肤科学美容部医美实施者与意向者规模调研，14 个国家，2024 年对比 2022 年<br/>
+            ²⁰ 科莱恩 (Kline) 2025 财年出版物，美国+中国+欧洲，医疗护理提供方，按出货额计<br/>
+            ²¹ Moradi, Amir 等：《黄酮-玻色因外用方案在接受 GLP-1 受体激动剂治疗受试者超声项目术前及术后的临床功效》，海报编号：P0689。
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 19/26 ==================== -->
+    <article class="page-card" id="page-19">
+      <span class="page-badge">19/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <h3 class="text-base font-semibold text-slate-600">
+          <span class="lang-en">III. &nbsp;Hair and scalp health under the spotlight</span>
+          <span class="lang-zh block zh-block">III. 备受瞩目的头发与头皮健康</span>
+        </h3>
+
+        <div class="space-y-3.5">
+          <div>
+            <p class="lang-en">From hair loss to dandruff, hair and scalp concerns are the second leading reason for consulting a dermatologist²². Hair is now the fastest-growing segment, yet it remains very underdeveloped: haircare in dermocosmetics only represents one third of haircare in total beauty.</p>
+            <p class="lang-zh zh-block">从脱发到头皮屑，头发与头皮问题是人们咨询皮肤科医生的第二大主因²²。护发目前是增长最快的细分品类，但仍处于高度欠发达状态：功效性护肤品中的护发业务仅占整个美妆护发市场的三分之一。</p>
+          </div>
+          <div>
+            <p class="lang-en">Leading the charge are two key brands: Vichy Dercos and CeraVe. Vichy Dercos, a pioneer in hair and scalp research, has become the most recommended haircare brand by dermatologists²³ and the leader in dermatology markets where it has been present for the past five years²⁴. Its new Dercos Aminexil R.E.G.E.N. applies longevity science to haircare. This scalp serum uses a unique blend of actives like Aminexil and Niacinamide to combat hair loss and promote healthy hair growth. Advanced technology is also behind solutions like Vichy ScalpConsultPro, a smart camera used by pharmacists to give accurate scalp and hair beauty diagnosis for targeted treatment recommendations.</p>
+            <p class="lang-zh zh-block">引领这一浪潮的是两大核心品牌：薇姿德科斯 (Vichy Dercos) 和适乐肤 (CeraVe)。薇姿德科斯作为头发与头皮研究的先驱，已成为皮肤科医生推荐最多的护发品牌²³，并在过去五年中一直是其所在功效性市场的领导者²⁴。其新品 Dercos Aminexil R.E.G.E.N. 将长寿科学应用于护发领域。这款头皮精华采用亚美尼斯分子 (Aminexil) 和烟酰胺等独特活性成分复配，对抗脱发并促进健康头发生长。先进技术同样赋能于 Vichy ScalpConsultPro 等解决方案——这是一款供药剂师使用的智能检测摄像头，可提供精准的头皮与发质美容诊断，从而给出针对性的护理建议。</p>
+          </div>
+          <div>
+            <p class="lang-en">Meanwhile, CeraVe, the number one dermatologist-recommended skincare brand in the United States²⁵, has expanded into haircare with its first anti-dandruff range, a breakthrough system that effectively eliminates visible flakes without disrupting the scalp barrier.</p>
+            <p class="lang-zh zh-block">与此同时，美国排名第一的皮肤科医生推荐护肤品牌适乐肤²⁵也进军护发领域，推出了首个去屑系列，这一突破性系统能够在不破坏头皮屏障的前提下有效消除可见头屑。</p>
+          </div>
+        </div>
+
+        <h3 class="text-base font-semibold text-slate-600 pt-2">
+          <span class="lang-en">IV. &nbsp;Suncare and sun protection</span>
+          <span class="lang-zh block zh-block">IV. 防晒与光防护</span>
+        </h3>
+
+        <div class="space-y-3.5">
+          <div>
+            <p class="lang-en">The Dermatological Beauty Division upholds the need for sun protection. Despite its importance, daily SPF use remains low: in the US for example, only 18% of men and 42% of women use sunscreen every day²⁶. Lower sunscreen usage can stem from dissatisfaction with the product experience, especially in hot and humid countries. Leveraging these consumer insights, L'Oréal Dermatological Beauty has refined its suncare offerings.</p>
+            <p class="lang-zh zh-block">皮肤科学美容部始终坚持防晒的必要性。尽管防晒至关重要，但日常防晒 (SPF) 的使用率仍然偏低：以美国为例，仅有 18% 的男性和 42% 的女性每天使用防晒霜²⁶。防晒使用率低往往源于对产品使用体验的不满，在炎热潮湿的国家尤为如此。借助这些消费者洞察，欧莱雅皮肤科学美容部不断优化其防晒产品。</p>
+          </div>
+          <div>
+            <p class="lang-en">Building on more than 85 years of research, we innovate with new textures and formulations to increase the daily adoption of SPF around the world. In 2025, La Roche-Posay launched Anthelios UVAIR™ SPF 50+, providing ultra-light, broad-spectrum sun protection and hydration that feels invisible on the skin; and Anthelios UVMUNE 400 Anti-Dark Spot Fluid, a breakthrough solution powered by L'Oréal's patented Mexoryl 400 and Melasyl™. This formula protects against <span class="text-slate-400 text-xs">(continues on next page)</span></p>
+            <p class="lang-zh zh-block">依托超过 85 年的研究积累，我们通过创新质地和配方来提高全球日常防晒的普及率。2025 年，理肤泉推出了 Anthelios UVAIR™ SPF 50+，提供超轻薄、隐形肤感的广谱防晒与保湿体验；以及由欧莱雅专利成分麦色滤 400 (Mexoryl 400) 和麦拉色链 (Melasyl™) 赋能的突破性产品——大哥大淡斑防晒液 (Anthelios UVMUNE 400 Anti-Dark Spot Fluid)。该配方可抵御（接下一页）</p>
+          </div>
+        </div>
+
+        <div class="footnote-area">
+          <div class="lang-en">
+            ²² International Dermatologists Barometer, conducted by a third party covering 36 markets, H1 2025.<br/>
+            ²³ International Claim Study Survey conducted by a third party (APlusA) on the skincare and haircare market involving dermatologists in 29 countries, 2025.<br/>
+            ²⁴ LDB One Market, official retail panels, offline &amp; online, YTD SEPT 25.<br/>
+            ²⁵ IQVIA, ProVoice Survey, rolling 12-month data as of January 2025.<br/>
+            ²⁶ Holman, Dawn M et al: "Patterns of sunscreen use on the face and other exposed skin among US adult." Journal of the American Academy of Dermatology vol. 73,1 (2015): 83-92.e1.
+          </div>
+          <div class="lang-zh mt-1">
+            ²² 国际皮肤科医生晴雨表，覆盖 36 个市场，2025 年上半年。 | ²³ 国际宣称研究调查 (APlusA)，29 个国家，2025 年。<br/>
+            ²⁴ LDB One Market 官方零售监测面板，截至 2025 年 9 月累计数据。 | ²⁵ IQVIA ProVoice 调研，截至 2025 年 1 月。<br/>
+            ²⁶ Holman, Dawn M 等：《美国成年人面部及其他暴露皮肤使用防晒霜的模式》，《美国皮肤病学会杂志》2015。
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 20/26 ==================== -->
+    <article class="page-card" id="page-20">
+      <span class="page-badge">20/26</span>
+
+      <div class="mt-2 space-y-4 text-sm text-slate-700">
+        <div>
+          <p class="lang-en">ultra-long UVA rays while helping to fade dark spots and prevent hyperpigmentation.</p>
+          <p class="lang-zh zh-block">……超长波 UVA 射线，同时帮助淡化色斑并预防色素沉着过度。</p>
+        </div>
+
+        <div>
+          <p class="lang-en">We also address the urgent need for skin cancer prevention and detection through advocacy. In 2025, La Roche-Posay's #DermsAgainstBurns campaign quickly worked with skin health experts to counter a dangerous TikTok "sunburn stripes" challenge among young people. The brand also engaged the gaming community through its Gaming for Cause initiative, running a 24-hour global livestream across 10 countries, which raised $230,000 for melanoma checks and skin cancer prevention.</p>
+          <p class="lang-zh zh-block">我们还通过公众倡导来应对皮肤癌预防与检测的迫切需求。2025 年，理肤泉发起的 #DermsAgainstBurns 活动迅速联合皮肤健康专家，反击在年轻人中流行的危险 TikTok“晒伤条纹 (sunburn stripes)”挑战。该品牌还通过“Gaming for Cause（为公益而战）”倡议与游戏玩家社区互动，在 10 个国家开展了 24 小时全球直播，为黑色素瘤筛查和皮肤癌预防筹集了 23 万美元。</p>
+        </div>
+
+        <h2 class="section-title text-xl pt-3">
+          <span class="lang-en block">BEAUTY TECH</span>
+          <span class="lang-zh block text-lg mt-0.5">美妆科技</span>
+        </h2>
+
+        <h3 class="font-bold text-slate-900">
+          <span class="lang-en block">L'Oréal Groupe Beauty Tech journey</span>
+          <span class="lang-zh zh-block block">欧莱雅集团的美妆科技之旅</span>
+        </h3>
+
+        <div class="space-y-3.5">
+          <div>
+            <p class="lang-en">Our foundation is deeply rooted in a passion for innovation, a drive that traces back to our visionary founder, Eugène Schueller. This pioneering spirit of entrepreneurship and exploration continues to define our culture today as we constantly push the boundaries of the beauty industry.</p>
+            <p class="lang-zh zh-block">我们的根基深植于对创新的热情，这一驱动力可追溯至我们富有远见的创始人欧仁·舒莱尔 (Eugène Schueller)。这种勇于开拓的企业家精神和探索精神至今仍在定义我们的企业文化，推动我们不断突破美妆行业的边界。</p>
+          </div>
+          <div>
+            <p class="lang-en">At the heart of this drive is our purpose to "create the beauty that moves the world." We believe in beauty as a powerful force for confidence, connection, and progress. This guiding principle shapes every facet of our business, guiding our mission to offer every person the best of beauty through an unwavering commitment to safety, quality, innovation, responsibility, and inclusivity.</p>
+            <p class="lang-zh zh-block">这一驱动力的核心是我们的使命：“创造美，让世界为之所动 (create the beauty that moves the world)。”我们坚信美是带来信心、联结和进步的强大力量。这一指导原则塑造了我们业务的方方面面，指引着我们的使命——通过对安全、品质、创新、责任和包容性的坚定承诺，为每个人提供最极致的美。</p>
+          </div>
+          <div>
+            <p class="lang-en">We believe that being a leader in innovation comes with great responsibility. Because we recognize that beauty is an essential human need and a powerful means of self-expression, we are committed to ensuring our technology is a force for good. We create solutions that not only enhance beauty experiences but also contribute to a more responsible and inclusive future, making beauty accessible to all.</p>
+            <p class="lang-zh zh-block">我们深信，成为创新领导者伴随着重大的责任。因为我们认识到美是人类的一项基本需求，也是自我表达的重要方式，所以我们致力于确保我们的技术成为向善的力量。我们创造的解决方案不仅能提升美妆体验，还能助力构建一个更具责任感和包容性的未来，让所有人都能触及美。</p>
+          </div>
+          <div>
+            <p class="lang-en">As L'Oréal's Deputy CEO, in charge of Research, Innovation &amp; Technology, Barbara Lavernos said: <strong>"Our 4,000 scientists and over 8,000 Digital, Tech, and Data talents around the world share a single obsession: to innovate and offer our consumers, through our brands, the best of tech, science, and creativity and create unequalled beauty experiences that meet the infinite diversity of their needs and aspirations."</strong></p>
+            <p class="lang-zh zh-block">正如欧莱雅负责研发、创新和科技的副首席执行官芭芭拉·拉维诺斯 (Barbara Lavernos) 所言：<strong>“我们遍布全球的 4,000 名科学家和超过 8,000 名数字化、科技与数据人才有着共同的执着：不断创新，并通过我们的品牌将最顶尖的科技、科学与创造力带给消费者，打造无与伦比的美妆体验，满足他们无限多元的需求与向往。”</strong></p>
+          </div>
+          <div>
+            <p class="lang-en">Science and technology have always been the driving force at the heart of L'Oréal's success. More than fifteen years ago, we actively engaged in a digital revolution at L'Oréal and in 2018, we decided to embark the entire company on a second one to become the undisputed leader in Beauty Tech, applying cutting-edge technologies to the world of beauty. Since then, technological innovation <span class="text-slate-400 text-xs">(continues on next page)</span></p>
+            <p class="lang-zh zh-block">科学与技术一直是欧莱雅成功的核心驱动力。十五年多前，我们在欧莱雅积极开启了数字化革命；2018 年，我们决定带领全公司开启第二次转型，将前沿技术应用于美妆领域，成为无可争议的美妆科技领导者。自此，技术创新（接下一页）</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 21/26 ==================== -->
+    <article class="page-card" id="page-21">
+      <span class="page-badge">21/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <div>
+          <p class="lang-en">has continued to push boundaries and inspire us to think bigger and go further. <strong>Today, data, AI, and generative or agentic AI are redefining the way we work, as well as the products and services we create.</strong> Tomorrow, new breakthrough technologies will further accelerate our performance and make it possible to deliver entirely new services to our consumers.</p>
+          <p class="lang-zh zh-block">……持续突破边界，激励我们格局更大、走得更远。<strong>今天，数据、人工智能以及生成式或代理式人工智能 (generative or agentic AI) 正在重新定义我们的工作方式，以及我们所创造的产品和服务。</strong>明天，新的突破性技术将进一步加速我们的业绩表现，使我们能够为消费者提供全新的服务。</p>
+        </div>
+
+        <div>
+          <p class="lang-en">Our teams are the driving force behind our past and ongoing ability to reinvent ourselves. Together, we are inventing the future of beauty, a <strong>Beauty for each powered by Beauty Tech - personalized, inclusive and responsible.</strong></p>
+          <p class="lang-zh zh-block">我们的团队是我们过去及持续自我重塑的驱动力。我们将携手共创美妆的未来——由美妆科技赋能的<strong>“因人而异的美 (Beauty for each)”：个性化、包容且负责任。</strong></p>
+        </div>
+
+        <div class="text-xs text-slate-600">
+          <span class="lang-en">Further information on Digital and Tech: <span class="underline text-blue-700">L'Oréal, the Beauty Tech acceleration with AI | L'Oréal Finance</span></span>
+          <span class="lang-zh block mt-1">了解更多数字化与科技信息：<span class="underline text-blue-700">欧莱雅：借助 AI 加速美妆科技发展 | 欧莱雅财经</span></span>
+        </div>
+
+        <h3 class="font-bold text-slate-900 text-base pt-2">
+          <span class="lang-en block">Beauty Tech at L'Oréal Dermatological Beauty Division</span>
+          <span class="lang-zh zh-block block">欧莱雅皮肤科学美容部的美妆科技</span>
+        </h3>
+
+        <!-- Spotscan+ -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+          <div class="md:col-span-8">
+            <ul class="list-disc pl-5">
+              <li>
+                <div class="font-bold text-slate-900 mb-1">La Roche-Posay Spotscan+ <span class="lang-zh font-normal text-slate-500">（理肤泉 Spotscan+）</span></div>
+                <p class="lang-en">Far from being a simple skin problem, acne is a real public health issue that impacts the quality of life of millions of people. That's why La Roche-Posay has been a pioneer in using AI for skin health, launching in 2019 the first skin analysis dedicated to acne: SPOTSCAN+. This tool, available for free in more than 41 countries and developed with dermatologists, provides users with a personalized acne skincare routine to build healthy habits and navigate their acne journey with confidence.</p>
+                <p class="lang-zh zh-block">痤疮绝非简单的皮肤问题，而是影响数百万人生活质量的真实公共卫生问题。正因如此，理肤泉一直是将人工智能应用于皮肤健康领域的先驱，并于 2019 年推出了首个专注于痤疮的皮肤分析工具：SPOTSCAN+。该工具与皮肤科医生共同开发，目前已在超过 41 个国家免费提供，为用户提供个性化的抗痘护肤方案，帮助他们养成健康习惯，自信应对战痘之旅。</p>
+              </li>
+            </ul>
+          </div>
+          <div class="md:col-span-4">
+            <div class="rounded-xl bg-gradient-to-br from-slate-900 via-blue-950 to-sky-900 text-white p-4 text-center shadow-sm">
+              <div class="text-[10px] uppercase tracking-widest text-sky-300">AI Acne Analysis</div>
+              <div class="text-base font-extrabold mt-1">SPOTSCAN+</div>
+              <div class="my-3 mx-auto w-14 h-20 rounded-xl border-2 border-sky-400/70 flex items-center justify-center bg-sky-500/10 text-[10px] text-sky-200">AI Scan</div>
+              <div class="text-[11px] text-sky-200">Free in 41+ Countries</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Vichy ScalpConsult Pro -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-start pt-2">
+          <div class="md:col-span-8">
+            <ul class="list-disc pl-5">
+              <li>
+                <div class="font-bold text-slate-900 mb-1">Vichy ScalpConsult Pro <span class="lang-zh font-normal text-slate-500">（薇姿 ScalpConsult Pro）</span></div>
+                <p class="lang-en">ScalpConsult Pro is a state-of-the-art diagnostic tool that brings professional scalp and hair analysis directly to the pharmacy counter. With 50% of adults suffering from dandruff and 80% of men/40% of women affected by hair loss, scalp concerns are among the top complaints in dermatological offices. Addressing this growing demand, ScalpConsult Pro combines advanced hardware, featuring a 4K camera, 33mm lens, 3 light modes, and 20X zoom, with an AI-powered iPad app.</p>
+                <p class="lang-zh zh-block">ScalpConsult Pro 是一款尖端诊断工具，可将专业的头皮与发质分析直接带到药房柜台。50% 的成年人受头皮屑困扰，80% 的男性和 40% 的女性受脱发影响，头皮问题已成为皮肤科诊所最常见的诉求之一。为满足这一日益增长的需求，ScalpConsult Pro 将先进硬件（配备 4K 摄像头、33mm 镜头、3 种光照模式和 20 倍变焦）与人工智能驱动的 iPad 应用程序相结合。</p>
+                <div class="lang-en mt-2">
+                  The seamless 4-step approach allows providers to:
+                  <ol class="list-decimal pl-5 mt-1 space-y-0.5">
+                    <li>Visualize the scalp under three automatic lighting types.</li>
+                    <li>Complete the questionnaire with patient-specific hair and scalp details.</li>
+                    <li>Obtain an in-depth diagnosis via automated algorithm scoring.</li>
+                    <li>Deliver personalized treatment solutions powered by Vichy Dercos, the #1 dermo haircare brand.</li>
+                  </ol>
+                </div>
+                <div class="lang-zh zh-block mt-2">
+                  其无缝的四步流程使专业人员能够：
+                  <ol class="list-decimal pl-5 mt-1 space-y-0.5">
+                    <li>在三种自动光照模式下直观观察头皮状况。</li>
+                    <li>填写包含患者具体发质和头皮细节的问卷。</li>
+                    <li>通过自动算法评分获得深度诊断结果。</li>
+                    <li>提供由排名第一的功效性护发品牌薇姿德科斯 (Vichy Dercos) 赋能的个性化护理方案。</li>
+                  </ol>
+                </div>
+              </li>
+            </ul>
+          </div>
+          <div class="md:col-span-4">
+            <div class="rounded-xl bg-gradient-to-br from-slate-100 to-slate-200 border border-slate-200 p-4 text-center">
+              <div class="text-xs font-bold text-slate-800">Vichy ScalpConsult Pro</div>
+              <div class="text-[11px] text-slate-500 mt-1">4K Camera · 33mm Lens · 20X Zoom</div>
+              <div class="mt-3 grid grid-cols-3 gap-1 text-[10px] font-semibold text-teal-800">
+                <span class="bg-white rounded py-1 border border-slate-200">3 Lights</span>
+                <span class="bg-white rounded py-1 border border-slate-200">AI App</span>
+                <span class="bg-white rounded py-1 border border-slate-200">4 Steps</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 22/26 ==================== -->
+    <article class="page-card" id="page-22">
+      <span class="page-badge">22/26</span>
+
+      <div class="mt-2 space-y-6 text-sm text-slate-700">
+        <!-- SkinCeuticals 1:1 Pro Virtual Consultation -->
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-center">
+          <div class="md:col-span-8">
+            <ul class="list-disc pl-5">
+              <li>
+                <div class="font-bold text-slate-900 mb-1">SkinCeuticals 1:1 Pro Virtual Consultation <span class="lang-zh font-normal text-slate-500">（修丽可 1:1 专业在线咨询）</span></div>
+                <p class="lang-en">1:1 Pro Virtual Consultation is a premium, virtual consultation platform that connects consumers directly with medical aesthetic professionals. This digital service brings the clinical authority of the doctor's office into the comfort of the consumer's home. Through personalized, one-on-one video consultations, certified skincare experts analyze individual skin needs, discuss pre- and post-procedure protocols (such as complementing neurotoxin or hyaluronic acid injections), and design bespoke, high-performance regimens. It represents the ultimate digital expression of SkinCeuticals' leadership in integrated skincare.</p>
+                <p class="lang-zh zh-block">1:1 专业在线咨询是一个高端虚拟咨询平台，可将消费者与医美专业人士直接相连。这项数字化服务将医生诊室的临床权威性带入消费者舒适的家中。通过个性化的一对一视频问诊，经认证的护肤专家能够分析个人肌肤需求，探讨医美术前及术后方案（例如配合肉毒素或玻尿酸注射），并量身定制高效护肤方案。它代表了修丽可在“整全护肤”领域领导地位的极致数字化体现。</p>
+              </li>
+            </ul>
+          </div>
+          <div class="md:col-span-4">
+            <div class="rounded-xl bg-zinc-900 text-white p-4 text-center border border-zinc-700">
+              <div class="text-[10px] tracking-widest uppercase text-zinc-400">SKINCEUTICALS</div>
+              <div class="text-sm font-bold mt-1">1:1 Pro Virtual Consultation</div>
+              <div class="text-[11px] text-zinc-300 mt-2">One-on-one video consultations with certified experts</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- L'ORÉAL GROUPE'S COMMITMENT -->
+        <h2 class="section-title text-xl pt-2">
+          <span class="lang-en block">L'ORÉAL GROUPE'S COMMITMENT</span>
+          <span class="lang-zh block text-lg mt-0.5">欧莱雅集团的承诺</span>
+        </h2>
+
+        <h3 class="font-bold text-slate-900">
+          <span class="lang-en block">Diversity, Equity &amp; Inclusion at L'Oréal Groupe</span>
+          <span class="lang-zh zh-block block">欧莱雅集团的多元、公平与包容 (DE&amp;I)</span>
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+          <!-- Left DE&I Poster Card -->
+          <div class="md:col-span-5">
+            <div class="h-full rounded-xl bg-gradient-to-br from-slate-800 via-teal-900 to-amber-900 text-white p-5 flex flex-col justify-between min-h-[260px] shadow-sm">
+              <div class="text-[10px] uppercase tracking-widest text-teal-200">L'Oréal Groupe DE&amp;I</div>
+              <div class="my-4">
+                <div class="text-4xl font-black leading-none">100%</div>
+                <div class="text-sm font-bold uppercase leading-snug mt-2">
+                  OF OUR BRANDS ARE COMMITTED TO DIVERSITY, EQUITY &amp; INCLUSION
+                </div>
+                <div class="lang-zh text-xs text-teal-100 mt-1.5">我们 100% 的品牌都致力于多元、公平与包容</div>
+              </div>
+              <div class="text-xs font-bold tracking-[0.2em] uppercase border-t border-white/20 pt-2">L'ORÉAL GROUPE</div>
+            </div>
+          </div>
+
+          <!-- Right Text -->
+          <div class="md:col-span-7 space-y-4">
+            <div>
+              <p class="lang-en"><strong>We believe in beauty that is inclusive, generous, and sustainable.</strong> For us beauty is about self-expression, empowerment, and self-confidence. We believe that everyone can express themselves through their own individual beauty. When we feel like our true selves, we can do amazing things and have a positive impact for our loved ones, communities, and the planet. We see beauty as a universal aspiration, that can be found in many sources and celebrates everyone.</p>
+              <p class="lang-zh zh-block"><strong>我们坚信美是包容、慷慨且可持续的。</strong>对我们而言，美关乎自我表达、自我赋能与自信。我们相信每个人都能通过自己独特的美来表达自我。当我们能做真实的自己时，就能创造非凡成就，并为所爱之人、社区和地球带来积极影响。我们将美视为一种普世的向往，它源于多元之处，并礼赞每一个人。</p>
+            </div>
+            <div>
+              <p class="lang-en"><strong>What does inclusion mean for L'Oréal?</strong><br/>As a company of more than 95,000 individuals of 169 nationalities, L'Oréal has been committed and proactive on diversity, equity and inclusion for over 20 years. Our ambition is to be the most inclusive beauty leader and to contribute to a society in where people can feel safe, equal, respected and valued.</p>
+              <p class="lang-zh zh-block"><strong>包容对欧莱雅意味着什么？</strong><br/>作为一家拥有来自 169 个国家和地区、超过 95,000 名员工的企业，欧莱雅 20 多年来一直积极致力于多元、公平与包容。我们的愿景是成为最具包容性的美妆领导者，并为构建一个让人们感到安全、平等、受尊重且被珍视的社会贡献力量。</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 23/26 ==================== -->
+    <article class="page-card" id="page-23">
+      <span class="page-badge">23/26</span>
+
+      <div class="mt-2 space-y-4 text-sm text-slate-700">
+        <div>
+          <p class="lang-en"><strong>We are committed to being as diverse as the people we serve.</strong> We are convinced that when people of all identities, cultures and backgrounds are accepted and valued, it makes for a stronger company and more harmonious communities. It helps us to offer each and every person around the world the best of beauty: for all skin and hair types, genders, identities, cultures, ages. Diversity, equity, and inclusion fuel the innovation, inspiration and ambition that help us create the beauty that moves the world.</p>
+          <p class="lang-zh zh-block"><strong>我们致力于像我们所服务的群体一样多元化。</strong>我们深信，当不同身份、文化和背景的人们都得到接纳与重视时，公司会更强大，社区也会更和谐。这有助于我们为世界各地的每一个人提供极致的美：涵盖所有肤质与发质、性别、身份、文化与年龄。多元、公平与包容激发了我们的创新、灵感与雄心，助力我们创造让世界为之所动的美。</p>
+        </div>
+
+        <div>
+          <p class="lang-en"><strong>Our actions cover 4 pillars:</strong> Socio-economic &amp; Multicultural Diversity; Physical, Mental &amp; Social Well-being; Age &amp; Generations and Gender Equity &amp; inclusion of LGBTQIA+ people, and they are reflected in:</p>
+          <p class="lang-zh zh-block"><strong>我们的行动涵盖四大支柱：</strong>社会经济与多元文化多样性；身心与社会福祉；年龄与代际；以及性别平等与 LGBTQIA+ 群体的包容性。具体体现在：</p>
+        </div>
+
+        <ul class="list-disc pl-6 space-y-2.5">
+          <li>
+            <p class="lang-en"><strong>Inclusive workplace</strong> for everyone, enabling disclosure by denouncing any form of discrimination, physical or psychological violence and offenses to human rights.</p>
+            <p class="lang-zh zh-block">为所有人打造<strong>包容的工作场所</strong>，通过谴责任何形式的歧视、身体或心理暴力以及侵犯人权的行为，鼓励坦诚发声。</p>
+          </li>
+          <li>
+            <p class="lang-en">Accounting for the needs and preferences of <strong>consumers of all identities, cultures, and backgrounds</strong> in developing our products and marketing to respond to the many and varied ideals of beauty.</p>
+            <p class="lang-zh zh-block">在产品研发和市场营销中充分考虑<strong>不同身份、文化和背景消费者</strong>的需求与偏好，以回应丰富多元的审美理想。</p>
+          </li>
+          <li>
+            <p class="lang-en"><strong>Hiring, promoting, and developing</strong> people of all <strong>identities, cultures, and backgrounds</strong>; and training them in <strong>leadership.</strong></p>
+            <p class="lang-zh zh-block"><strong>招聘、晋升和培养</strong>来自各种身份、文化和背景的人才，并为他们提供领导力培训。</p>
+          </li>
+          <li>
+            <p class="lang-en">Supporting initiatives and <strong>organizations that work for diversity, equity and inclusion</strong>, in the commitments of our Group and its brands.</p>
+            <p class="lang-zh zh-block">在集团及旗下品牌的承诺中，支持致力于<strong>多元、公平与包容的倡议和组织</strong>。</p>
+          </li>
+          <li>
+            <p class="lang-en">Embedding diversity, equity and inclusion in our <strong>Inclusive Sourcing strategy</strong> with our suppliers, empowering women, people of all genders, identities, cultures, and backgrounds <strong>all along our supply chain</strong>, in our "extended company".</p>
+            <p class="lang-zh zh-block">将多元、公平与包容融入与供应商合作的<strong>包容性采购战略</strong>中，在整个供应链——即我们的“延伸企业”中，赋能女性以及各种性别、身份、文化和背景的人群。</p>
+          </li>
+        </ul>
+
+        <div class="pt-3 space-y-2.5">
+          <h3 class="font-bold text-slate-900">
+            <span class="lang-en block">Diversity, Equity and Inclusion Awards &amp; Certifications</span>
+            <span class="lang-zh zh-block block">多元、公平与包容奖项与认证</span>
+          </h3>
+          <div>
+            <p class="lang-en"><strong>FTSE D&amp;I Index:</strong> L'Oréal ranked number 4 in the FTSE Diversity &amp; Inclusion Index* 2025 Top 10 companies, featuring as the only French company in the 2025 global Top 10.</p>
+            <p class="lang-zh zh-block"><strong>富时多元与包容指数 (FTSE D&amp;I Index)：</strong>欧莱雅在 2025 年富时多元与包容指数全球十强企业中排名第 4，是 2025 年全球前十中唯一入选的法国企业。</p>
+          </div>
+          <div>
+            <p class="lang-en"><strong>Equileap:</strong> L'Oréal among the Top 100 in the Equileap Women's Equality in the Workplace Top 100 Ranking 2026.</p>
+            <p class="lang-zh zh-block"><strong>Equileap：</strong>欧莱雅入选 2026 年 Equileap 职场性别平等全球百强榜单。</p>
+          </div>
+          <div>
+            <p class="lang-en"><strong>Disability:IN</strong> - L'Oréal recognised in Brazil, Canada, Colombia, France, Germany, India, Italy, Japan, the United Kingdom and the United States by Disability:IN as a World's Top Disability Inclusive Businesses in the Disability Equality Index 2026.</p>
+            <p class="lang-zh zh-block"><strong>Disability:IN：</strong>欧莱雅在 2026 年残障平等指数 (Disability Equality Index) 中，于巴西、加拿大、哥伦比亚、法国、德国、印度、意大利、日本、英国和美国获 Disability:IN 评为“全球最佳残障包容企业”。</p>
+          </div>
+          <div>
+            <p class="lang-en"><strong>Ethisphere Institute:</strong> L'Oréal recognised in 2026 for the 17th time as one of the World's Most Ethical Companies by the Ethisphere Institute.</p>
+            <p class="lang-zh zh-block"><strong>道德村协会 (Ethisphere Institute)：</strong>2026 年，欧莱雅第 17 次获道德村协会评为“全球最具商业道德企业”之一。</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 24/26 ==================== -->
+    <article class="page-card" id="page-24">
+      <span class="page-badge">24/26</span>
+
+      <div class="mt-2 space-y-4 text-sm text-slate-700">
+        <h3 class="font-bold text-slate-900 underline">
+          <span class="lang-en block">Our commitments at L'Oréal Dermatological Beauty Division</span>
+          <span class="lang-zh block no-underline zh-block">欧莱雅皮肤科学美容部的承诺</span>
+        </h3>
+
+        <div>
+          <p class="lang-en">At L'Oréal Dermatological Beauty, we believe skin health is a right, not a privilege. Because we know we can only truly thrive when our ecosystem thrives alongside us, we are deeply committed to investing in global health and environmental sustainability.</p>
+          <p class="lang-zh zh-block">在欧莱雅皮肤科学美容部，我们坚信皮肤健康是一项权利，而非特权。因为我们深知，只有当我们的生态系统与我们共同繁荣时，我们才能真正茁壮成长，因此我们坚定致力于投资全球健康与环境可持续发展。</p>
+        </div>
+
+        <h4 class="font-bold text-slate-900 pt-1">
+          <span class="lang-en block">L'Oréal Act For Dermatology - Increasing Access to Skin Health:</span>
+          <span class="lang-zh zh-block block">欧莱雅皮肤健康公益行动 (L'Oréal Act For Dermatology) —— 提升皮肤健康的可及性：</span>
+        </h4>
+
+        <div>
+          <p class="lang-en">L'Oréal Act For Dermatology: A landmark program spearheaded by the L'Oréal Dermatological Beauty Division, representing an investment of €20 million to make skin health accessible to all, in partnership with the WHO Foundation.</p>
+          <p class="lang-zh zh-block">欧莱雅皮肤健康公益行动是由欧莱雅皮肤科学美容部牵头的一项里程碑式项目，与世界卫生组织基金会 (WHO Foundation) 合作，投入 2000 万欧元，旨在让所有人都能享有皮肤健康。</p>
+        </div>
+
+        <div>
+          <p class="lang-en">Today, the L'Oréal Act For Dermatology has announced several milestone projects:</p>
+          <p class="lang-zh zh-block">目前，“欧莱雅皮肤健康公益行动”已宣布了多项里程碑项目：</p>
+        </div>
+
+        <ol class="list-decimal pl-6 space-y-2.5">
+          <li>
+            <p class="lang-en"><strong>The Global Access to Skin Health Observatory study</strong> is the first ever global study assessing access to dermatological care published in JAMA Dermatology. With over 2 billion people living with skin conditions²⁷, the findings reveal staggering disparities and dermatological deserts worldwide.</p>
+            <p class="lang-zh zh-block"><strong>全球皮肤健康可及性观察研究：</strong>这是发表在《美国医学会皮肤病学杂志》(JAMA Dermatology) 上的首个评估全球皮肤科医疗服务可及性的研究。在全球超过 20 亿人患有皮肤问题的背景下²⁷，研究结果揭示了世界各地令人震惊的医疗资源差距和“皮肤科医疗荒漠”。</p>
+          </li>
+          <li>
+            <p class="lang-en"><strong>The ILDS Image Gallery</strong> is the first ever open access, peer-reviewed image gallery covering skin disease on all skin colors, types &amp; tones. Contributors are dermatologists from all around the world, it will be accessible to all health care professionals and help in education in skin health.</p>
+            <p class="lang-zh zh-block"><strong>ILDS 皮肤病图像库：</strong>这是首个开放获取、经同行评审的图像库，涵盖所有肤色、肤质与色调的皮肤疾病。由世界各地的皮肤科医生共同供稿，将向所有医疗专业人士开放，助力皮肤健康教育。</p>
+          </li>
+          <li>
+            <p class="lang-en"><strong>L'Oréal Act For Dermatology Awards:</strong> Rewards voluntary dermatological initiatives led by dermatologists in prevention and education on skin health, in access to care and support of patients facing skin conditions.</p>
+            <p class="lang-zh zh-block"><strong>欧莱雅皮肤健康公益行动奖：</strong>旨在表彰由皮肤科医生主导的公益性皮肤学项目，涵盖皮肤健康预防与科普、提升就医可及性以及为皮肤病患者提供支持。</p>
+          </li>
+        </ol>
+
+        <!-- Centered Visual Banner: L'Oréal Act For Dermatology -->
+        <div class="my-5 max-w-md mx-auto rounded-xl bg-gradient-to-r from-stone-800 via-amber-950/90 to-stone-900 text-white p-6 text-center shadow-sm">
+          <div class="text-base font-bold tracking-[0.2em] uppercase">L'ORÉAL</div>
+          <div class="text-sm font-medium text-amber-200 mt-0.5">Act For Dermatology</div>
+          <div class="text-[11px] text-stone-300 mt-2">€20M Partnership with WHO Foundation · Skin Health for All</div>
+        </div>
+
+        <div class="footnote-area">
+          <div class="lang-en">²⁷ The Lancet Global Health Metrics Volume 392, Issue 10159 p1789-1858 November 10, 2018.</div>
+          <div class="lang-zh mt-0.5">²⁷ 《柳叶刀》全球健康指标，第 392 卷，第 10159 期，第 1789-1858 页，2018 年 11 月 10 日。</div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 25/26 ==================== -->
+    <article class="page-card" id="page-25">
+      <span class="page-badge">25/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <h3 class="font-bold text-slate-900 text-base">
+          <span class="lang-en block">Sustainability at L'Oréal Groupe</span>
+          <span class="lang-zh zh-block block">欧莱雅集团的可持续发展</span>
+        </h3>
+
+        <div class="grid grid-cols-1 md:grid-cols-12 gap-5 items-stretch">
+          <!-- Left Forest & River Visual Card -->
+          <div class="md:col-span-5">
+            <div class="h-full rounded-xl bg-gradient-to-b from-emerald-900 via-teal-800 to-emerald-950 text-white p-5 flex flex-col justify-between min-h-[240px] shadow-sm">
+              <div class="text-[10px] uppercase tracking-widest text-emerald-300">L'Oréal for the Future</div>
+              <div class="my-4 text-center">
+                <svg class="w-16 h-16 mx-auto text-emerald-300/90" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c2.485 0 4.5-4.03 4.5-9S14.485 3 12 3m0 18c-2.485 0-4.5-4.03-4.5-9S9.515 3 12 3m0 0a8.997 8.997 0 017.843 4.582M12 3a8.997 8.997 0 00-7.843 4.582" />
+                </svg>
+                <div class="text-sm font-bold mt-2">25+ Years of Sustainability</div>
+                <div class="text-[11px] text-emerald-200 mt-0.5">欧莱雅，为明天</div>
+              </div>
+              <div class="text-[10px] text-emerald-200/80 text-center border-t border-white/15 pt-2">Protecting Planet Beauty &amp; Communities</div>
+            </div>
+          </div>
+
+          <!-- Right Text -->
+          <div class="md:col-span-7 space-y-3">
+            <div>
+              <p class="lang-en">For over 25 years, L'Oréal has proactively worked towards a sustainable and inclusive future, seeking to protect the planet's beauty and empowering communities worldwide.</p>
+              <p class="lang-zh zh-block">25 年多来，欧莱雅一直积极致力于打造可持续且包容的未来，力求保护地球之美并赋能全球社区。</p>
+            </div>
+            <div>
+              <p class="lang-en">We made choices very early on that were ahead of their time and which have helped us become better prepared to tackle the challenges facing the world today. The L'Oréal for the Future program, launched in 2020, is the latest chapter in this long journey, and continues our deep and long-held commitment to transparent and impactful change. It reflects our conviction that economic performance and environmental and social responsibility are inseparable.</p>
+              <p class="lang-zh zh-block">我们很早就做出了极具前瞻性的选择，这使我们能够更从容地应对当今世界面临的挑战。2020 年启动的“欧莱雅，为明天 (L'Oréal for the Future)”项目是这一漫长征程的最新篇章，延续了我们对透明且富有影响力的变革的长期深厚承诺。它体现了我们的坚定信念：经济效益与环境及社会责任密不可分。</p>
+            </div>
+          </div>
+        </div>
+
+        <div>
+          <p class="lang-en">As the world's largest beauty company, we recognize our unique position and responsibility to drive real, meaningful change: from addressing the impacts of climate change, to safeguarding natural resources, to championing circularity, and building community resilience, our actions are anchored in latest environmental science and underpinned by our desire for constant improvement.</p>
+          <p class="lang-zh zh-block">作为全球最大的美妆公司，我们深知自身独特的地位与责任，致力于推动切实而深远的变革：从应对气候变化的影响、保护自然资源，到倡导循环经济和增强社区韧性，我们的行动植根于最新的环境科学，并以持续改进的愿景为支撑。</p>
+        </div>
+
+        <div class="pt-1 space-y-2.5">
+          <h4 class="font-bold text-slate-900 underline">
+            <span class="lang-en block">Some of our key results in 2025:</span>
+            <span class="lang-zh block no-underline zh-block">2025 年的部分关键成果：</span>
+          </h4>
+          <ul class="list-disc pl-6 space-y-2">
+            <li>
+              <span class="lang-en block">In 2025, L'Oréal Groupe reaches <strong>100% renewable energy</strong> across operated sites and stores²⁸.</span>
+              <span class="lang-zh zh-block block">2025 年，欧莱雅集团所有运营场所和门店实现 <strong>100% 使用可再生能源</strong>²⁸。</span>
+            </li>
+            <li>
+              <span class="lang-en block">In 2025, <strong>67% of ingredients</strong> in formulas sourced from nature or from recycled materials.</span>
+              <span class="lang-zh zh-block block">2025 年，配方中 <strong>67% 的成分</strong>源自天然或再生材料。</span>
+            </li>
+            <li>
+              <span class="lang-en block">In 2025, <strong>56% of the water</strong> used for industrial purposes in our factories was recycled and reused.</span>
+              <span class="lang-zh zh-block block">2025 年，工厂工业用水中 <strong>56% 实现了循环再利用</strong>。</span>
+            </li>
+            <li>
+              <span class="lang-en block">In 2025, <strong>37% reduction</strong> in the use of virgin plastic for product packaging compared to 2019 absolute terms.</span>
+              <span class="lang-zh zh-block block">2025 年，产品包装中原生塑料的使用量较 2019 年绝对值<strong>减少了 37%</strong>。</span>
+            </li>
+            <li>
+              <span class="lang-en block">In 2025, <strong>more than five million people</strong> supported through our brand's social engagement programmes²⁹.</span>
+              <span class="lang-zh zh-block block">2025 年，通过旗下品牌的社会公益项目，<strong>惠及超过 500 万人</strong>²⁹。</span>
+            </li>
+          </ul>
+        </div>
+
+        <div class="footnote-area">
+          <div class="lang-en">
+            ²⁸ Operated stores where we hold an electricity subscription<br/>
+            ²⁹ Over the 2020–2030
+          </div>
+          <div class="lang-zh mt-0.5">
+            ²⁸ 指由欧莱雅直接签约供电的自营门店 &nbsp;|&nbsp; ²⁹ 2020–2030 年期间
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+    <!-- ==================== PAGE 26/26 ==================== -->
+    <article class="page-card" id="page-26">
+      <span class="page-badge">26/26</span>
+
+      <div class="mt-2 space-y-5 text-sm text-slate-700">
+        <div class="space-y-3">
+          <h3 class="font-bold text-slate-900 underline">
+            <span class="lang-en block">Sustainability Awards &amp; Distinctions:</span>
+            <span class="lang-zh block no-underline zh-block">可持续发展奖项与荣誉：</span>
+          </h3>
+
+          <div>
+            <p class="lang-en"><strong><u>CDP A-list:</u></strong> L'Oréal has been recognized with a triple-A rating by the global environmental non-profit organization CDP, for the 10th year running, for its leadership in corporate transparency, and its performance on climate change, forests and water security - becoming the first and only company to achieve this distinction. L'Oréal was one of only 23 companies to receive a triple-A score in 2025, out of 22,100 companies reporting this year, and the only one to get it 10 consecutive times. This distinction recognizes the deep commitment of L'Oréal to building a sustainable future.</p>
+            <p class="lang-zh zh-block"><strong>CDP A 级榜单 (CDP A-list)：</strong>欧莱雅因在企业透明度以及应对气候变化、森林保护和水安全方面的卓越表现，连续第 10 年获得全球环境非营利组织 CDP 的“三 A”评级，成为全球首家也是唯一一家获此殊荣的企业。2025 年，在参与报告的 22,100 家企业中，仅有 23 家获得“三 A”评分，而欧莱雅是唯一连续 10 次获此评级的企业。这一荣誉彰显了欧莱雅对构建可持续未来的坚定承诺。</p>
+          </div>
+
+          <div>
+            <p class="lang-en"><strong><u>EcoVadis: 89/100 – Platinum Medal:</u></strong> In 2026, L'Oréal was awarded the EcoVadis Platinum medal for its environmental and social performance, achieving a score of 89 out of 100. This recognition ranks L'Oréal in the top 1% of the highest-rated companies in the world among 150,000 companies assessed.</p>
+            <p class="lang-zh zh-block"><strong>EcoVadis：89/100 —— 铂金奖章：</strong>2026 年，欧莱雅凭借在环境与社会表现方面的突出成绩（得分 89/100）荣获 EcoVadis 铂金奖章。这一认证使欧莱雅在全球接受评估的 150,000 家企业中跻身前 1%。</p>
+          </div>
+        </div>
+
+        <div class="pt-2 space-y-3">
+          <h3 class="font-bold text-slate-900 text-base">
+            <span class="lang-en block">Sustainability &amp; Planet Health: Transforming Dermocosmetics for the Future</span>
+            <span class="lang-zh zh-block block">可持续发展与地球健康：面向未来重塑功效性护肤</span>
+          </h3>
+
+          <div>
+            <p class="lang-en">Healthy skin requires a healthy planet. In line with <em>L'Oréal for the Future</em>, L'Oréal Dermatological Beauty is transforming its business model across circularity, medical advocacy, and operations:</p>
+            <p class="lang-zh zh-block">健康的肌肤需要健康的地球。与“欧莱雅，为明天”项目保持一致，欧莱雅皮肤科学美容部正在循环经济、医学倡导和运营方面全面转型其商业模式：</p>
+          </div>
+
+          <ul class="list-disc pl-6 space-y-2.5">
+            <li>
+              <p class="lang-en"><strong>Eco-designed by default:</strong> L'Oréal Dermatological Beauty eco-designs 99% of its new and renovated products, continually optimizing packaging weight, recyclability and the natural or bio-based profile of its formulas.</p>
+              <p class="lang-zh zh-block"><strong>默认生态设计：</strong>欧莱雅皮肤科学美容部对 99% 的新品及升级产品采用生态设计，持续优化包装重量、可回收性以及配方的天然或生物基属性。</p>
+            </li>
+            <li>
+              <p class="lang-en"><strong>The refill revolution:</strong> The division is helping drive the dermocosmetics market's shift from single-use formats to circular ones. Its refill revenue has grown more than tenfold since 2021. Some innovative pouches, including those for La Roche-Posay Effaclar and CeraVe, use over 70% less plastic than standard bottles.</p>
+              <p class="lang-zh zh-block"><strong>替换装革命：</strong>该部门正助力推动功效性护肤品市场从一次性包装向循环包装转型。自 2021 年以来，其替换装营收增长了十倍以上。部分创新替换袋（包括理肤泉清痘净肤系列 Effaclar 和适乐肤 CeraVe）的塑料使用量比标准瓶装减少超过 70%。</p>
+            </li>
+            <li>
+              <p class="lang-en"><strong>Pioneering decarbonization:</strong> L'Oréal Dermatological Beauty has reduced its packaging intensity by 31.5% (g/g versus 2019). This contributes to L'Oréal's SBTi-validated target to reduce absolute Scope 3 GHG emissions by 28% by 2030, as the Group works toward net zero by 2050.</p>
+              <p class="lang-zh zh-block"><strong>引领脱碳进程：</strong>欧莱雅皮肤科学美容部的包装强度降低了 31.5%（g/g，对比 2019 年）。这助力实现了欧莱雅经科学碳目标倡议 (SBTi) 验证的目标——到 2030 年将范围三 (Scope 3) 温室气体绝对排放量减少 28%，推动集团迈向 2050 年净零排放。</p>
+            </li>
+          </ul>
+
+          <!-- Bottom 2-up Visual Gallery: Refill Pouch & Refillable Jar -->
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-lg mx-auto pt-3">
+            <div class="rounded-xl bg-gradient-to-br from-emerald-50 to-green-100 border border-emerald-200 p-4 text-center">
+              <div class="text-xs font-bold text-emerald-900">Dercos / Effaclar Refill Pouch</div>
+              <div class="text-lg font-black text-emerald-700 mt-1">-70% Plastic</div>
+              <div class="text-[11px] text-emerald-800/80 mt-0.5">创新替换袋 · 减少超 70% 塑料</div>
+            </div>
+            <div class="rounded-xl bg-gradient-to-br from-sky-50 to-blue-100 border border-sky-200 p-4 text-center">
+              <div class="text-xs font-bold text-sky-900">Circular Refillable Jar</div>
+              <div class="text-lg font-black text-sky-700 mt-1">10× Growth</div>
+              <div class="text-[11px] text-sky-800/80 mt-0.5">循环替换装 · 自 2021 年营收增长 10 倍+</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-footer">C1 - Internal use</div>
+    </article>
+
+  </main>
+
+  <script>
+    /**
+     * Switch display language mode: 'zh' | 'en' | 'bilingual'
+     * Preserves scroll position and updates segmented control styling.
+     */
+    function setLang(mode) {
+      document.body.classList.remove('mode-zh', 'mode-en', 'mode-bilingual');
+      document.body.classList.add('mode-' + mode);
+
+      const buttons = {
+        zh: document.getElementById('btn-lang-zh'),
+        en: document.getElementById('btn-lang-en'),
+        bilingual: document.getElementById('btn-lang-bilingual')
+      };
+
+      Object.keys(buttons).forEach(key => {
+        const btn = buttons[key];
+        if (!btn) return;
+        if (key === mode) {
+          btn.classList.add('bg-[#005f73]', 'text-white', 'shadow-sm');
+          btn.classList.remove('text-slate-600', 'hover:text-slate-900');
+        } else {
+          btn.classList.remove('bg-[#005f73]', 'text-white', 'shadow-sm');
+          btn.classList.add('text-slate-600', 'hover:text-slate-900');
+        }
+      });
+    }
+
+    /**
+     * Toggle mobile Table of Contents drawer
+     */
+    function toggleTocDrawer() {
+      const sidebar = document.getElementById('toc-sidebar');
+      const overlay = document.getElementById('toc-overlay');
+      const isHidden = sidebar.classList.contains('-translate-x-full');
+      if (isHidden) {
+        sidebar.classList.remove('-translate-x-full');
+        overlay.classList.remove('hidden');
+      } else {
+        sidebar.classList.add('-translate-x-full');
+        overlay.classList.add('hidden');
+      }
+    }
+
+    function closeTocOnMobile() {
+      if (window.innerWidth < 1280) {
+        const sidebar = document.getElementById('toc-sidebar');
+        const overlay = document.getElementById('toc-overlay');
+        sidebar.classList.add('-translate-x-full');
+        overlay.classList.add('hidden');
+      }
+    }
+
+    /**
+     * Highlight active page in sidebar while scrolling
+     */
+    window.addEventListener('DOMContentLoaded', () => {
+      const pages = document.querySelectorAll('.page-card');
+      const links = document.querySelectorAll('.toc-link');
+
+      const observer = new IntersectionObserver(
+        entries => {
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              const id = entry.target.getAttribute('id');
+              links.forEach(link => {
+                if (link.getAttribute('href') === '#' + id) {
+                  link.classList.add('active');
+                } else {
+                  link.classList.remove('active');
+                }
+              });
+            }
+          });
+        },
+        { rootMargin: '-20% 0px -65% 0px', threshold: 0 }
+      );
+
+      pages.forEach(page => observer.observe(page));
+    });
+  </script>
+</body>
+</html>
